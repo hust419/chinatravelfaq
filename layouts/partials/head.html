@@ -2,8 +2,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-<title>{{ if .IsHome }}{{ .Site.Title }} — {{ .Site.Params.description }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
-<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+<title>{{ if .IsHome }}{{ .Site.Title }} — {{ .Site.Params.tagline | default .Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+
+{{- /* Description: use the page's own, otherwise build a sensible one per page kind
+       so no indexed page ships an empty meta description. */}}
+{{- $desc := .Description }}
+{{- if not $desc }}
+  {{- if eq .Kind "term" }}
+    {{- if eq .Data.Singular "tag" }}
+      {{- $desc = printf "Guides tagged “%s” on China Travel FAQ — practical answers for foreigners travelling to China." .Title }}
+    {{- else }}
+      {{- $desc = printf "%s guides for travellers visiting China — visas, payments, transport, apps and safety, answered in plain English." .Title }}
+    {{- end }}
+  {{- else if eq .Kind "section" }}
+    {{- $desc = printf "Every China travel guide on China Travel FAQ, grouped by topic. Practical answers for foreign visitors on visas, payments, transport and more." }}
+  {{- else if eq .Kind "taxonomy" }}
+    {{- $desc = printf "Browse China Travel FAQ guides by %s." .Data.Singular }}
+  {{- else }}
+    {{- $desc = .Site.Params.description }}
+  {{- end }}
+{{- end }}
+<meta name="description" content="{{ $desc }}">
+
+{{- /* Keep thin tag pages out of the index to concentrate crawl budget on real guides. */}}
+{{- $noindex := false }}
+{{- if eq .Kind "term" }}
+  {{- if eq .Data.Singular "tag" }}{{ $noindex = true }}{{ end }}
+{{- end }}
+{{- if eq .Kind "taxonomy" }}
+  {{- if eq .Data.Plural "tags" }}{{ $noindex = true }}{{ end }}
+{{- end }}
+{{- if $noindex }}
+<meta name="robots" content="noindex, follow">
+{{- end }}
 
 <!-- Canonical -->
 <link rel="canonical" href="{{ .Permalink }}">
@@ -12,14 +43,14 @@
 <meta property="og:site_name" content="{{ .Site.Title }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
-<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+<meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:locale" content="en_US">
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
-<meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+<meta name="twitter:description" content="{{ $desc }}">
 
 <!-- Favicon (inline SVG) -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%87%A8%F0%9F%87%B3%3C/text%3E%3C/svg%3E">

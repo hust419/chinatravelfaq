@@ -160,3 +160,8 @@ a:hover { text-decoration: underline; }
   .hero .lede, .lede { font-size: 1rem; }
   .post-nav { flex-direction: column; }
 }
+
+/* Category intro copy (from the per-category _index.md files) */
+.page-intro { max-width: 68ch; margin: 0 0 16px; font-size: .97rem; line-height: 1.65; color: var(--muted); }
+.page-intro p { margin: 0 0 10px; }
+.page-intro p:last-child { margin-bottom: 0; }

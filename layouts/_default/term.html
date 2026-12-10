@@ -1,6 +1,7 @@
 {{ define "main" }}
 <header class="page-header">
   <h1>{{ .Title }}</h1>
+  {{ with .Content }}<div class="page-intro">{{ . }}</div>{{ end }}
   <p class="muted">{{ len .Pages }} guide{{ if ne (len .Pages) 1 }}s{{ end }} in this category</p>
 </header>
 

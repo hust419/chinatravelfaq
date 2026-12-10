@@ -1,0 +1,36 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+{{- /*
+  Custom sitemap.
+
+  The tag taxonomy generates one thin page per tag (38 of them for 11 articles).
+  They are marked noindex in head.html and deliberately kept out of the sitemap so
+  that a new domain spends its limited crawl budget on real guides instead.
+  Category pages are kept: they carry real editorial value and internal links.
+*/ -}}
+{{- $keep := slice }}
+{{- range .Pages }}
+  {{- $skip := false }}
+  {{- if eq .Kind "term" }}
+    {{- if eq .Data.Singular "tag" }}{{ $skip = true }}{{ end }}
+  {{- end }}
+  {{- if eq .Kind "taxonomy" }}
+    {{- if eq .Data.Plural "tags" }}{{ $skip = true }}{{ end }}
+  {{- end }}
+  {{- if and (not $skip) .Permalink }}{{ $keep = $keep | append . }}{{ end }}
+{{- end }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {{- range $keep }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    {{- if not .Lastmod.IsZero }}
+    <lastmod>{{ safeHTML (.Lastmod.Format "2006-01-02T15:04:05-07:00") }}</lastmod>
+    {{- end }}
+    {{- with .Sitemap.ChangeFreq }}
+    <changefreq>{{ . }}</changefreq>
+    {{- end }}
+    {{- if ge .Sitemap.Priority 0.0 }}
+    <priority>{{ .Sitemap.Priority }}</priority>
+    {{- end }}
+  </url>
+  {{- end }}
+</urlset>
