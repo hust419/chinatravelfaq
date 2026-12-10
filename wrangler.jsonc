@@ -1,0 +1,16 @@
+// Cloudflare Workers Builds configuration
+// The Worker name MUST match the project name in the Cloudflare dashboard.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "chinatravelfaq",
+  "compatibility_date": "2026-12-10",
+  "observability": {
+    "enabled": true
+  },
+  // Pure static site: Hugo outputs to ./public, Workers serves it as static assets.
+  // No Worker script (main) is needed — Cloudflare serves matching files directly.
+  "assets": {
+    "directory": "public",
+    "not_found_handling": "404-page"
+  }
+}
