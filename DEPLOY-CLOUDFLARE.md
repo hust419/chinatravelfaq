@@ -85,11 +85,36 @@ curl -s https://chinatravelfaq.pages.dev/how-to-pay-in-china/ \
 
 Only do this **after** the `.pages.dev` site works.
 
+> **Apex domains (`chinatravelfaq.com`) require the domain to be a Cloudflare zone.** Adding only a CNAME record at GoDaddy works for subdomains (e.g. `www.chinatravelfaq.com`) but **not** for the bare domain. On the free plan you must move authoritative DNS to Cloudflare.
+
+### 4.1 Move DNS from GoDaddy to Cloudflare (free plan)
+
+1. Cloudflare dashboard → **Domains** → **Onboard a domain**
+2. Enter the apex domain `chinatravelfaq.com` and select the **Free** plan
+3. Choose **Quick scan** for existing DNS records, then **Continue**
+4. **Review the scanned records carefully — this is the #1 gotcha:**
+   - If you use **GoDaddy email**, make sure the **MX records** and any `email`, `mail`, `autodiscover` CNAMEs were carried over. Losing MX = your inbox stops receiving mail.
+   - Keep any TXT records used for SPF/DKIM/DMARC and domain verification.
+5. Cloudflare assigns **two nameservers** (e.g. `ada.ns.cloudflare.com`, `bob.ns.cloudflare.com`). Copy them exactly — save them somewhere, you need them in a minute.
+6. **GoDaddy** → **My Products** → the domain → **DNS** / **Nameservers** → **Change nameservers** → select **Custom**:
+   - **Delete** all existing authoritative nameservers
+   - Paste the two Cloudflare nameservers, one per line
+   - Save
+7. **If DNSSEC is enabled at GoDaddy, turn it off first** (remove the DS record), otherwise the domain will not resolve after the change.
+8. Wait for Cloudflare to show **Active** in the dashboard (a few minutes; can take up to 24 h). During this window the site may briefly be unreachable.
+
+> You do **not** need to transfer the domain registration to Cloudflare — just change the nameservers. Keep paying renewal at GoDaddy.
+
+### 4.2 Attach the domain to the Pages project
+
 1. Project → **Custom domains** → **Set up a custom domain**
 2. Enter `chinatravelfaq.com` → **Continue**
-3. If the domain's DNS is on Cloudflare: the `CNAME`/`ALIAS` record is created automatically → **Activate domain**
-4. If the domain is registered elsewhere: point the nameservers to Cloudflare first (recommended), or create the CNAME Cloudflare shows you at your registrar
-5. Repeat for `www.chinatravelfaq.com` (Cloudflare will redirect `www` → apex automatically once both are added)
+3. Since the domain is now a Cloudflare zone, Cloudflare creates the proxied CNAME automatically → **Activate domain**
+4. Repeat for `www.chinatravelfaq.com` — once both exist, Cloudflare redirects `www` → apex automatically
+
+TLS certificates are issued automatically (usually under a minute).
+
+> **Important:** do not manually add the CNAME at GoDaddy before associating the domain in the Pages dashboard — that produces a `522` error. Always use the **Set up a custom domain** flow first.
 
 TLS is issued automatically (usually < 1 minute).
 
