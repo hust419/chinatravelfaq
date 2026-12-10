@@ -1,0 +1,46 @@
+{{ define "main" }}
+<section class="hero">
+  <h1>China Travel, Answered.</h1>
+  <p class="lede">Clear, practical answers to the questions every foreign traveler asks before and during a trip to China — visas, payments, high-speed rail, eSIM, safety and more.</p>
+  <p class="muted">Built for travelers using Google, ChatGPT and Perplexity. Every answer is structured, sourced and kept up to date.</p>
+</section>
+
+<section class="categories">
+  <h2>Explore by topic</h2>
+  <div class="card-grid">
+    {{ range .Site.Menus.main }}
+      <a class="card" href="{{ .URL }}">
+        <span class="card-icon">
+          {{ if eq .Name "Before You Go" }}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8 17h8"/></svg>
+          {{ else if eq .Name "Money and Payment" }}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 15h4"/></svg>
+          {{ else if eq .Name "Getting Around" }}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14"/><path d="M8 16l-2 4"/><path d="M16 16l2 4"/><circle cx="9" cy="13" r=".6"/><circle cx="15" cy="13" r=".6"/></svg>
+          {{ else }}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+          {{ end }}
+        </span>
+        <h3>{{ .Name }}</h3>
+      </a>
+    {{ end }}
+  </div>
+</section>
+
+<section class="latest">
+  <h2>Latest guides</h2>
+  <div class="list-grid">
+    {{ range first 12 (where .Site.RegularPages "Section" "faq") }}
+      <article class="list-card">
+        <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
+        {{ with .Params.lede }}<p>{{ . }}</p>{{ end }}
+        <div class="meta">
+          {{ with .Params.categories }}<span class="tag">{{ index . 0 }}</span>{{ end }}
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+        </div>
+      </article>
+    {{ end }}
+  </div>
+  <p><a class="btn" href="{{ "/faq/" | relURL }}">Browse all guides →</a></p>
+</section>
+{{ end }}

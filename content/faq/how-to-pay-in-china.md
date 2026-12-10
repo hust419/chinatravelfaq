@@ -1,0 +1,33 @@
+---
+title: "How to Pay in China as a Foreigner"
+date: 2026-12-09
+draft: false
+description: "Alipay and WeChat Pay now accept international cards. Here is how to set them up, what still needs cash, and how to avoid getting stuck at the checkout."
+slug: "how-to-pay-in-china"
+categories: ["Money and Payment"]
+tags: ["payment", "alipay", "wechat", "cards"]
+lede: "China is nearly cashless, but the good news is that Alipay and WeChat Pay now accept Visa and Mastercard. Set one up before you land and almost everything becomes tap-and-go."
+cta_url: "https://www.klook.com/"
+cta_text: "Find China activities on Klook"
+faqs:
+  - q: "Can I use my foreign credit card in China?"
+    a: "Yes. You can link an international Visa or Mastercard inside the Alipay or WeChat Pay app and pay by scanning QR codes almost everywhere. Large hotels and chain stores also accept foreign cards directly, but smaller shops often do not."
+  - q: "Do I still need cash in China?"
+    a: "Carry a small amount of RMB as a backup — roughly 200–500 yuan. It is useful for taxis that will not take app payments, small stalls, and emergencies, though most daily spending is done by phone."
+  - q: "Is Alipay or WeChat Pay better for tourists?"
+    a: "Alipay is generally easier for foreigners: its international card support is more mature and the English interface is clearer. Many travelers set up both, since some merchants only display one type of QR code."
+---
+
+## The short answer
+
+Set up **Alipay** with your international card before you arrive, keep a little **RMB cash** as backup, and you can pay for nearly anything — from street food to high-speed rail — by scanning a QR code.
+
+## Details
+
+- **Link a card before you go.** Download Alipay, register with your phone number, and add a Visa or Mastercard under "Bank Cards." Verify with a small test charge. Completing setup at home avoids awkward moments when you need SMS verification abroad.
+- **How QR payments work.** Most transactions are "scan to pay": you scan the merchant's code, enter the amount, and confirm. A foreign-card transaction usually incurs a small service fee (around 3%) above a certain amount — check the app for current thresholds.
+- **Where cash still wins.** Small vendors, rural areas, some taxis, and certain ticket machines may only take cash or local apps. Withdraw RMB from major bank ATMs (Bank of China, ICBC) using a UnionPay-enabled card.
+
+## Good to know
+
+> Keep your passport handy: some payment apps ask for identity verification tied to your passport number. Also, a working mobile data connection is essential — payment is almost impossible offline.

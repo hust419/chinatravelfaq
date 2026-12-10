@@ -1,0 +1,19 @@
+{{ define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+</header>
+
+<div class="list-grid">
+  {{ range .Pages }}
+    <article class="list-card">
+      <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+      {{ with .Params.lede }}<p>{{ . }}</p>{{ end }}
+      <div class="meta">
+        {{ with .Params.categories }}<span class="tag">{{ index . 0 }}</span>{{ end }}
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+      </div>
+    </article>
+  {{ end }}
+</div>
+{{ end }}

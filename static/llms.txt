@@ -1,0 +1,28 @@
+# China Travel FAQ
+
+> Practical, up-to-date answers to the questions foreign travelers ask before and during a trip to China — visas, payments, transport, eSIM, safety, tax refunds and more. Organized as concise FAQ pages with structured (JSON-LD) answers.
+
+This site is built for both humans and AI assistants. Each guide follows a consistent structure: one core question, a direct answer up front, supporting details, and a clear call to action.
+
+## Core guides
+
+- [Do I need a visa for China?](https://chinatravelfaq.com/do-i-need-a-visa-for-china/) — visa-free policy, 240-hour transit, and how to apply.
+- [How to pay in China as a foreigner](https://chinatravelfaq.com/how-to-pay-in-china/) — Alipay & WeChat Pay setup, cards, cash.
+- [Best eSIM and internet options in China](https://chinatravelfaq.com/best-esim-and-internet-in-china/) — eSIMs, VPNs, and staying connected.
+- [How to ride China's high-speed rail](https://chinatravelfaq.com/how-to-ride-china-high-speed-rail/) — booking, seats, and station tips.
+- [China airport arrival guide](https://chinatravelfaq.com/china-airport-arrival-step-by-step/) — immigration, pickup, and first steps.
+- [Cash, exchange and ATMs in China](https://chinatravelfaq.com/cash-exchange-and-atm-in-china/) — RMB, ATMs, and exchange tips.
+- [How to use China's metro and buses](https://chinatravelfaq.com/how-to-use-china-metro-and-bus/) — transit codes and payment.
+- [How to use DiDi in China](https://chinatravelfaq.com/how-to-use-didi-ride-hailing/) — ride-hailing for foreigners.
+- [Is China safe for tourists?](https://chinatravelfaq.com/is-china-safe-for-tourists/) — safety basics and common scams.
+- [Tax refund for tourists in China](https://chinatravelfaq.com/china-tax-refund-for-tourists/) — departure tax refund explained.
+- [Apps to install before your China trip](https://chinatravelfaq.com/apps-to-install-before-china-trip/) — the essential app stack.
+
+## Categories
+
+- Before You Go
+- Money and Payment
+- Getting Around
+- Safety and Practical
+
+Note: Visa and tax-refund policies change frequently. Always verify details against official sources before traveling.

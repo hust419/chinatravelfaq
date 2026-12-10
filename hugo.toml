@@ -1,0 +1,55 @@
+baseURL = "https://chinatravelfaq.com/"
+languageCode = "en-us"
+title = "China Travel FAQ"
+description = "Practical, up-to-date answers to the questions every foreign traveler has about visiting China — visas, payments, transport, eSIM, safety and more."
+defaultContentLanguage = "en"
+
+# 永久链接：短链 /slug/
+[permalinks]
+  faq = "/:slug/"
+
+# 分页
+[pagination]
+  pagerSize = 12
+
+# 分类体系
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+# 生成 sitemap
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
+  filename = "sitemap.xml"
+
+# 导航菜单：四大固定分类
+[[menu.main]]
+  name = "Before You Go"
+  url = "/categories/before-you-go/"
+  weight = 10
+
+[[menu.main]]
+  name = "Money and Payment"
+  url = "/categories/money-and-payment/"
+  weight = 20
+
+[[menu.main]]
+  name = "Getting Around"
+  url = "/categories/getting-around/"
+  weight = 30
+
+[[menu.main]]
+  name = "Safety and Practical"
+  url = "/categories/safety-and-practical/"
+  weight = 40
+
+# Markdown 渲染设置
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = "github"
+
+# llms.txt 作为静态文件放在 static/llms.txt，随站点一起发布

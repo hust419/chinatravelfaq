@@ -1,0 +1,16 @@
+{{ define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  <p class="muted">{{ len .Pages }} guide{{ if ne (len .Pages) 1 }}s{{ end }} in this category</p>
+</header>
+
+<div class="list-grid">
+  {{ range .Pages }}
+    <article class="list-card">
+      <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+      {{ with .Params.lede }}<p>{{ . }}</p>{{ end }}
+      <div class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></div>
+    </article>
+  {{ end }}
+</div>
+{{ end }}
