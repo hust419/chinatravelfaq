@@ -18,14 +18,13 @@ Google Analytics sets first-party cookies (for example `_ga`) to distinguish uni
 
 ## Advertising
 
-This site is supported by advertising served through **Google AdSense**.
+This site currently does **not** display third-party advertising, and no advertising cookies are set.
 
-- Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.
-- Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet.
-- You may opt out of personalised advertising by visiting [Google Ads Settings](https://www.google.com/settings/ads).
-- You can also opt out of third-party vendor cookies for personalised advertising at [aboutads.info](https://www.aboutads.info/choices/).
+If advertising is introduced in the future, it will be served through **Google AdSense**, and this policy will be updated before that happens to describe the relevant cookies and opt-out options. In that case:
 
-If you are in the European Economic Area, the United Kingdom or Switzerland, a consent message will be shown where required by law, and you can choose whether to allow personalised advertising.
+- Third-party vendors, including Google, would use cookies to serve ads based on your prior visits to this or other websites.
+- You could opt out of personalised advertising at [Google Ads Settings](https://www.google.com/settings/ads).
+- You could also opt out of third-party vendor cookies for personalised advertising at [aboutads.info](https://www.aboutads.info/choices/).
 
 ## Third-party links
 

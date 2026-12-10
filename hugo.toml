@@ -58,10 +58,12 @@ defaultContentLanguage = "en"
 [params]
   # Google Analytics 4 衡量 ID，形如 G-XXXXXXXXXX
   # 获取：analytics.google.com → 管理 → 数据流 → 网页数据流
-  googleAnalyticsID = ""
+  googleAnalyticsID = "G-1DC922V2G7"
 
   # Google AdSense 发布商 ID，形如 ca-pub-1234567890123456
   # 获取：adsense.google.com → 账号 → 账号信息
+  # 当前未启用：留空时不注入任何广告代码，也不生成 ads.txt
+  # 以后要开启，只需填入 ca-pub-xxxx 并 push，模板会自动生效
   adsenseClientID = ""
 
   # Google Search Console 验证码（<meta> 方式的 content 值），可选
