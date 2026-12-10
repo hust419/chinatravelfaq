@@ -1,156 +1,185 @@
-# Deploy to Cloudflare Pages
+# Deploy to Cloudflare (Workers Builds)
 
-Step-by-step guide to publish this Hugo site on Cloudflare Pages (free tier).
+This is the **verified, working** deployment path for this Hugo site — from an empty GoDaddy domain to a live site at `https://chinatravelfaq.com`.
 
 Repository: <https://github.com/hust419/chinatravelfaq>
 
 ---
 
-## 0. Prerequisites
+## Architecture
 
-- The GitHub repo exists and `main` has content.
-- A Cloudflare account (free plan is enough).
+```
+GitHub push → Workers Builds (CI) → hugo build → wrangler deploy
+            → Cloudflare Workers Static Assets → chinatravelfaq.com
+```
 
----
-
-## 1. Create the Pages project
-
-1. Open the Cloudflare dashboard: <https://dash.cloudflare.com/>
-2. Left sidebar → **Workers & Pages**
-3. Click **Create application** → **Pages** tab → **Connect to Git**
-4. Authorize Cloudflare for GitHub if prompted, then pick the repo **`hust419/chinatravelfaq`**
-5. Click **Begin setup**
-
-> If Cloudflare lists no repos, click **Configure GitHub App** / **Add account** and grant access to the `chinatravelfaq` repo only.
+- **Build**: Hugo 0.145.0 (pinned via `HUGO_VERSION`), outputs to `public/`
+- **Hosting**: Cloudflare Workers Static Assets (no Worker script needed)
+- **DNS**: Cloudflare is authoritative nameserver; domain registered at GoDaddy
+- **SSL**: Cloudflare-issued (Let's Encrypt), auto-renewed
 
 ---
 
-## 2. Build settings (the important part)
+## 1. Create the Worker project
+
+As of late 2026 the Cloudflare dashboard uses a unified creation flow:
+
+1. <https://dash.cloudflare.com/> → **Workers & Pages** → **Create application**
+2. **From Git repository** → **Continue with GitHub** → authorize → pick `hust419/chinatravelfaq`
+3. Project name: `chinatravelfaq` — **must match** `name` in `wrangler.jsonc`
+4. You land on the **Create and deploy** step with two command fields.
+
+> This flow is **Workers Builds**, not the older Pages form. Both work for static Hugo, but the build settings live in different places. This guide follows Workers Builds because that is the current default UI.
+
+---
+
+## 2. Build configuration (verified values)
+
+In **Settings → Build**, set:
 
 | Field | Value |
 |---|---|
-| **Project name** | `chinatravelfaq` → site becomes `https://chinatravelfaq.pages.dev` |
-| **Production branch** | `main` |
-| **Framework preset** | `Hugo` (if the preset is missing, choose **None** and fill the fields below) |
-| **Build command** | `hugo --gc --minify --baseURL "$CF_PAGES_URL"` |
-| **Build output directory** | `public` |
+| **Build command** | `hugo --gc --minify --baseURL https://chinatravelfaq.com` |
+| **Deploy command** | `npx wrangler deploy` (default — leave as is) |
+| **Root directory** | `/` |
+| **Include paths** | `*` (default) |
+| **Exclude paths** | `node_modules/**, .git/` (default) |
 
-### Environment variables (expand "Environment variables (advanced)")
+In **Settings → Build → Build variables and secrets**, add:
 
-| Variable | Value |
+| Name | Value |
 |---|---|
 | `HUGO_VERSION` | `0.145.0` |
-| `HUGO_ENV` | `production` |
 
-Notes:
+### Why these exact values
 
-- `HUGO_VERSION` must be set, otherwise Cloudflare uses an old bundled Hugo and the build fails on `layouts/partials` (the `_partials` name changed in 0.146).
-- If `0.145.0` is unavailable, try `0.140.0` or `0.145.0` variants; any **0.128 ≤ version < 0.146** works with this theme.
-- `--baseURL "$CF_PAGES_URL"` rewrites all canonical URLs and sitemap entries to whatever domain the site is served from, so preview deploys and the `.pages.dev` domain both work without editing `hugo.toml`.
+- **Build command is mandatory.** If left empty, `wrangler deploy` triggers auto-configuration, which guesses `npx hugo` — **Hugo is not an npm package**, so the build fails with `npm error could not determine executable to run`.
+- **`hugo` is preinstalled** in the Workers Builds image (default `extended_0.147.7`), so call `hugo` directly, never `npx hugo`.
+- **`HUGO_VERSION=0.145.0`** pins the locally verified version and avoids surprises from newer Hugo template rules.
+- **`--baseURL https://chinatravelfaq.com`** is hardcoded because Workers Builds has no `CF_PAGES_URL` variable (that is Pages-only). This makes canonical URLs and `sitemap.xml` point to the real domain on **every** deploy, including previews.
+
+### Repository config (`wrangler.jsonc`)
+
+```jsonc
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "chinatravelfaq",
+  "compatibility_date": "2026-12-10",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "public",
+    "not_found_handling": "404-page"
+  }
+}
+```
+
+- `name` **must** equal the dashboard project name.
+- `assets.directory` points Workers at Hugo's output — this replaces the "Build output directory" field found in Pages.
+- No `main` entry: this is a pure static site, Cloudflare serves files directly.
 
 ---
 
 ## 3. Deploy
 
-Click **Save and Deploy**. The first build takes 1–3 minutes.
-
-Expected log tail:
+Save settings, then **Deployments → Retry** (or push any commit). Expected log tail:
 
 ```
+[build] Running: hugo --gc --minify --baseURL https://chinatravelfaq.com
 Total in 1234 ms
-✔ Finished in 345 ms
+Uploading assets ... Done
+Deployed! https://chinatravelfaq.<account>.workers.dev
 ```
 
-Then open `https://chinatravelfaq.pages.dev`.
-
-### Post-deploy checks
-
-```bash
-curl -sI https://chinatravelfaq.pages.dev/ | head -20          # 200 + security headers
-curl -s  https://chinatravelfaq.pages.dev/robots.txt | head    # AI crawlers allowed
-curl -s  https://chinatravelfaq.pages.dev/sitemap.xml | head -c 300
-curl -s  https://chinatravelfaq.pages.dev/llms.txt | head
-```
-
-Verify one article returns valid JSON-LD:
-
-```bash
-curl -s https://chinatravelfaq.pages.dev/how-to-pay-in-china/ \
-  | grep -o 'application/ld+json.*</script>' | head -c 400
-```
+Every push to `main` triggers a production build automatically.
 
 ---
 
-## 4. Bind the custom domain (`chinatravelfaq.com`)
-
-Only do this **after** the `.pages.dev` site works.
-
-> **Apex domains (`chinatravelfaq.com`) require the domain to be a Cloudflare zone.** Adding only a CNAME record at GoDaddy works for subdomains (e.g. `www.chinatravelfaq.com`) but **not** for the bare domain. On the free plan you must move authoritative DNS to Cloudflare.
+## 4. Bind the custom domain
 
 ### 4.1 Move DNS from GoDaddy to Cloudflare (free plan)
 
+Workers Custom Domains require the hostname to live in an **active Cloudflare zone**. Apex domains cannot use a plain CNAME, so authoritative DNS must move to Cloudflare.
+
 1. Cloudflare dashboard → **Domains** → **Onboard a domain**
-2. Enter the apex domain `chinatravelfaq.com` and select the **Free** plan
-3. Choose **Quick scan** for existing DNS records, then **Continue**
-4. **Review the scanned records carefully — this is the #1 gotcha:**
-   - If you use **GoDaddy email**, make sure the **MX records** and any `email`, `mail`, `autodiscover` CNAMEs were carried over. Losing MX = your inbox stops receiving mail.
-   - Keep any TXT records used for SPF/DKIM/DMARC and domain verification.
-5. Cloudflare assigns **two nameservers** (e.g. `ada.ns.cloudflare.com`, `bob.ns.cloudflare.com`). Copy them exactly — save them somewhere, you need them in a minute.
-6. **GoDaddy** → **My Products** → the domain → **DNS** / **Nameservers** → **Change nameservers** → select **Custom**:
-   - **Delete** all existing authoritative nameservers
-   - Paste the two Cloudflare nameservers, one per line
-   - Save
-7. **If DNSSEC is enabled at GoDaddy, turn it off first** (remove the DS record), otherwise the domain will not resolve after the change.
-8. Wait for Cloudflare to show **Active** in the dashboard (a few minutes; can take up to 24 h). During this window the site may briefly be unreachable.
+2. Enter `chinatravelfaq.com`, choose **Free** plan
+3. Choose **Quick scan** for existing records, then **Continue**
+4. **Review scanned records carefully:**
+   - Keep **MX records** and `mail` / `autodiscover` CNAMEs if you use GoDaddy email — losing MX breaks incoming mail.
+   - Keep TXT records for SPF / DKIM / DMARC (e.g. `_dmarc.chinatravelfaq.com`).
+   - GoDaddy's `_dominconnect` CNAME is harmless, keep it.
+5. Copy the **two nameservers** Cloudflare assigns
+6. **GoDaddy** → **My Products** → domain → **DNS / Nameservers** → **Change nameservers → Custom**:
+   - Delete all existing authoritative nameservers
+   - Paste the two Cloudflare nameservers exactly
+7. **If DNSSEC is enabled at GoDaddy, turn it off first** (remove the DS record), or the domain will not resolve.
+8. Wait for Cloudflare to show **Active** (minutes to hours).
 
-> You do **not** need to transfer the domain registration to Cloudflare — just change the nameservers. Keep paying renewal at GoDaddy.
+> Do **not** transfer the registration to Cloudflare — just change nameservers. Keep renewing at GoDaddy.
 
-### 4.2 Attach the domain to the Pages project
+### 4.2 Remove conflicting DNS records (the gotcha)
 
-1. Project → **Custom domains** → **Set up a custom domain**
-2. Enter `chinatravelfaq.com` → **Continue**
-3. Since the domain is now a Cloudflare zone, Cloudflare creates the proxied CNAME automatically → **Activate domain**
-4. Repeat for `www.chinatravelfaq.com` — once both exist, Cloudflare redirects `www` → apex automatically
+When the domain was onboarded, quick scan imported GoDaddy's old **A records** for the apex. Workers refuses to add a Custom Domain while any manually managed A/AAAA/CNAME exists for that hostname:
 
-TLS certificates are issued automatically (usually under a minute).
+```
+Hostname 'chinatravelfaq.com' already has externally managed DNS
+records (A, CNAME, etc). Delete them first or try a different hostname.
+```
 
-> **Important:** do not manually add the CNAME at GoDaddy before associating the domain in the Pages dashboard — that produces a `522` error. Always use the **Set up a custom domain** flow first.
+Go to **Domains → chinatravelfaq.com → DNS → Records** and delete **only**:
 
-TLS is issued automatically (usually < 1 minute).
+| Name | Type | Content (example) |
+|---|---|---|
+| `@` / `chinatravelfaq.com` | A | `15.197.148.33` |
+| `@` / `chinatravelfaq.com` | A | `3.33.130.190` |
 
-### After the custom domain is live
+Keep everything else: MX, TXT/DMARC, `_dominconnect`, `www`, `mail`.
 
-Switch canonical URLs from `.pages.dev` to the real domain:
+### 4.3 Add the Custom Domain
 
-1. Project → **Settings** → **Environment variables** → add
-   `CUSTOM_BASEURL` = `https://chinatravelfaq.com`
-2. Project → **Settings** → **Build & deployments** → change the build command to:
+1. Worker → **Settings → Domains & Routes → Add → Custom Domain**
+2. **Subdomain: leave empty** (the UI may pre-fill `www` — delete it; "Leave empty for root domain")
+3. Enable for: **Production**
+4. **Add domain**
 
-   ```
-   hugo --gc --minify --baseURL "${CUSTOM_BASEURL:-$CF_PAGES_URL}"
-   ```
+Cloudflare creates the DNS record and issues an SSL certificate automatically (usually < 1 minute).
 
-3. **Deployments** → **Retry deployment** (or push any commit)
+### 4.4 Optional: `www` support
 
-Now production builds canonicalise to `chinatravelfaq.com` while preview deployments still use their own URL.
+Workers Custom Domains match hostnames exactly — `www` and apex are separate. To support both:
 
----
-
-## 5. Automatic deploys
-
-Already on by default: every push to `main` triggers a production build. Every other branch / PR gets its own preview URL (`<branch>.chinatravelfaq.pages.dev`).
-
-To disable previews: **Settings → Build & deployments → Preview deployments → None**.
+1. Add a second Custom Domain with Subdomain `www`
+2. Add a **Redirect Rule**: `www.chinatravelfaq.com` → `chinatravelfaq.com` (301)
+3. Add a proxied A record for `www` → `192.0.2.0` (reserved placeholder; Cloudflare intercepts it for the redirect)
 
 ---
 
-## 6. Before you go live (content checklist)
+## 5. Verify
 
-- [ ] Replace every `cta_url` in `content/faq/*.md` with your real affiliate / booking link
-- [ ] Re-verify visa, tax-refund and payment facts against official sources (policies change often)
-- [ ] Add the AdSense script to `layouts/partials/head.html` once approved, then re-check page speed
-- [ ] Submit `sitemap.xml` in [Google Search Console](https://search.google.com/search-console)
-- [ ] Fill in a real contact address in `content/about.md` and `content/privacy.md`
+```bash
+curl -sI https://chinatravelfaq.com/ | head -10        # 200 + TLS
+curl -s  https://chinatravelfaq.com/robots.txt | head
+curl -s  https://chinatravelfaq.com/llms.txt | head
+curl -s  https://chinatravelfaq.com/sitemap.xml | head -c 200
+curl -s  https://chinatravelfaq.com/how-to-pay-in-china/ \
+  | grep -oE 'rel=canonical href=[^ >]+'              # must be chinatravelfaq.com
+```
+
+Verified result (2026-12-10):
+
+- Homepage: **HTTP 200**
+- TLS: Let's Encrypt, valid to 2027-03-10
+- `/robots.txt`, `/llms.txt`, `/sitemap.xml`, article pages: all **HTTP 200**
+- Canonical: `https://chinatravelfaq.com/how-to-pay-in-china/`
+
+---
+
+## 6. After launch
+
+- [ ] Submit the domain and `sitemap.xml` in [Google Search Console](https://search.google.com/search-console)
+- [ ] Replace every `cta_url` in `content/faq/*.md` with real affiliate/booking links
+- [ ] Re-check visa, tax-refund and payment facts against official sources
+- [ ] Add AdSense code to `layouts/partials/head.html` once approved
+- [ ] Revoke any temporary GitHub PAT that was used for setup
 
 ---
 
@@ -158,20 +187,23 @@ To disable previews: **Settings → Build & deployments → Preview deployments 
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| `Error: module "..." not found` | No Hugo modules used here — usually a wrong Hugo version | Set `HUGO_VERSION=0.145.0` |
-| `failed to render pages: partial "head.html" not found` | Hugo < 0.146 expects `layouts/_partials` | Use Hugo ≥ 0.146 or keep the current `layouts/partials` layout with `HUGO_VERSION=0.145.0` |
-| Site loads but CSS is missing | `baseURL` mismatch | Make sure the build command passes `--baseURL "$CF_PAGES_URL"` |
-| Pages links point to `chinatravelfaq.com` but domain is not live | `hugo.toml` `baseURL` used as-is | Add `--baseURL` to the build command (step 2) |
-| Build succeeds, page is blank | Wrong output directory | Must be `public` |
+| `npm error could not determine executable to run` | Build command empty → auto-config guessed `npx hugo` | Set Build command to `hugo --gc --minify --baseURL https://chinatravelfaq.com` |
+| `Worker name ... doesn't match` | Dashboard project name ≠ `wrangler.jsonc` `name` | Make them identical |
+| `Hostname ... already has externally managed DNS records` | Old apex A records from GoDaddy | Delete apex A/AAAA/CNAME records (keep MX/TXT) |
+| Site loads but links go to `pages.dev` / wrong domain | Wrong `baseURL` at build time | Use the hardcoded `--baseURL https://chinatravelfaq.com` build command |
+| Domain won't resolve after nameserver change | DNSSEC DS record still at GoDaddy | Remove DNSSEC at registrar |
+| CSS missing | Wrong assets directory | `wrangler.jsonc` → `assets.directory = "public"` |
 
 ---
 
-## Alternative: direct upload (no Git integration)
+## Alternative: Cloudflare Pages (classic flow)
 
-```bash
-# local machine
-hugo --gc --minify --baseURL "https://chinatravelfaq.pages.dev/"
-npx wrangler pages deploy public --project-name chinatravelfaq
-```
+If you prefer Pages instead of Workers Builds, in **Create application** scroll to the bottom and choose **Continue to Pages** → **Import an existing Git repository**. There the fields are:
 
-Requires `wrangler login`. Git integration is preferred because it rebuilds on every push.
+| Field | Value |
+|---|---|
+| Build command | `hugo --gc --minify --baseURL "$CF_PAGES_URL"` |
+| Build output directory | `public` |
+| `HUGO_VERSION` | `0.145.0` |
+
+Custom domain binding on Pages also requires moving DNS to Cloudflare, but Pages auto-redirects `www` → apex once both are added.
