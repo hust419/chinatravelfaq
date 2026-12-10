@@ -176,7 +176,7 @@ Verified result (2026-12-10):
 ## 6. After launch
 
 - [ ] Submit the domain and `sitemap.xml` in [Google Search Console](https://search.google.com/search-console)
-- [ ] Replace every `cta_url` in `content/faq/*.md` with real affiliate/booking links
+- [ ] Articles contain no affiliate links by default. Only add `cta_url` if you actually join an affiliate programme, and disclose it in `about.md` + `terms.md`
 - [ ] Re-check visa, tax-refund and payment facts against official sources
 - [ ] Add AdSense code to `layouts/partials/head.html` once approved
 - [ ] Revoke any temporary GitHub PAT that was used for setup

@@ -7,8 +7,6 @@ slug: "how-to-pay-in-china"
 categories: ["Money and Payment"]
 tags: ["payment", "alipay", "wechat", "cards"]
 lede: "China is nearly cashless, but the good news is that Alipay and WeChat Pay now accept Visa and Mastercard. Set one up before you land and almost everything becomes tap-and-go."
-cta_url: "https://www.klook.com/"
-cta_text: "Find China activities on Klook"
 faqs:
   - q: "Can I use my foreign credit card in China?"
     a: "Yes. You can link an international Visa or Mastercard inside the Alipay or WeChat Pay app and pay by scanning QR codes almost everywhere. Large hotels and chain stores also accept foreign cards directly, but smaller shops often do not."

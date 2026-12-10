@@ -2,7 +2,7 @@
 title: "Terms of Use"
 date: 2026-12-09
 draft: false
-description: "Terms and conditions for using China Travel FAQ, including disclaimers on travel advice and affiliate links."
+description: "Terms and conditions for using China Travel FAQ, including disclaimers on travel advice and links to third-party sites."
 slug: "terms"
 ---
 
@@ -16,9 +16,9 @@ Travel rules — especially visa policies, transit requirements and tax refund r
 
 We are not responsible for losses, costs or inconvenience arising from reliance on the information on this site.
 
-## Affiliate disclosure
+## Links to other sites
 
-Some links on this site are affiliate links. If you book or purchase through them, we may receive a commission at no additional cost to you. This does not influence our editorial content.
+This site links to third-party websites, mostly official sources such as embassy, railway, airline and payment provider pages. We do not control those sites and are not responsible for their content or practices. We do not currently use affiliate or sponsored links.
 
 ## Intellectual property
 

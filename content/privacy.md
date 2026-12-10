@@ -28,7 +28,7 @@ If advertising is introduced in the future, it will be served through **Google A
 
 ## Third-party links
 
-Some outbound links (for example, booking partners) point to third-party websites. Those sites have their own privacy policies, and we are not responsible for their practices. Affiliate links may use cookies to track referrals — check the partner's policy for details.
+Some outbound links point to third-party websites, mostly official sources such as embassy, railway, airline and payment provider pages. Those sites have their own privacy policies, and we are not responsible for their practices. This site does not use affiliate or referral links, so no referral cookies are set by us.
 
 ## Your choices
 

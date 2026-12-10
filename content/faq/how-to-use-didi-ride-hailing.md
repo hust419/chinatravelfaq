@@ -7,8 +7,6 @@ slug: "how-to-use-didi-ride-hailing"
 categories: ["Getting Around"]
 tags: ["didi", "taxi", "ride-hailing", "transport"]
 lede: "DiDi works for foreigners and has an English mode. Link an international card, type your pickup and destination, and you can ride almost anywhere without speaking Chinese."
-cta_url: "https://www.klook.com/"
-cta_text: "Book private transfers on Klook"
 faqs:
   - q: "Can foreigners use DiDi in China?"
     a: "Yes. DiDi offers an English interface and accepts international Visa and Mastercard cards. You do not need a Chinese phone number or bank account to take a ride."

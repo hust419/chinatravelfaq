@@ -48,7 +48,7 @@ Then in Cloudflare Pages: connect the repo, build command `hugo --gc --minify`, 
 ## Step 5 — Before going live
 
 - [ ] Replace `google-site-verification` placeholder in `layouts/_partials/head.html` (or delete that block).
-- [ ] Put your real affiliate links into the `cta_url` field of each article.
+- [ ] Nothing to fill for links — the articles carry no affiliate links. The `cta_url` field is optional and hidden when empty.
 - [ ] Double-check visa / tax-refund facts against official sources.
 - [ ] Publish 2–3 guides per week — see `content-calendar.md`. Do not publish all 11 on day one.
 

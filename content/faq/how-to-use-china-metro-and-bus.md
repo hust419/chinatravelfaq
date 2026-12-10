@@ -7,8 +7,6 @@ slug: "how-to-use-china-metro-and-bus"
 categories: ["Getting Around"]
 tags: ["metro", "bus", "transport", "transit"]
 lede: "China's metro systems are clean, fast and cheap. Unlock a transit code in Alipay or WeChat, scan at the gate, and you are ready to go — no paper ticket needed."
-cta_url: "https://www.klook.com/"
-cta_text: "Explore city passes on Klook"
 faqs:
   - q: "How do I pay for the metro in China?"
     a: "Open Alipay or WeChat Pay, activate the 'Transit' or 'Transport' code for the city, and scan it at the gate. You can also buy single-journey tokens at the station if you prefer."

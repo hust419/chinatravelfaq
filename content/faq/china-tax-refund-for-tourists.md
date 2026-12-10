@@ -7,8 +7,6 @@ slug: "china-tax-refund-for-tourists"
 categories: ["Before You Go"]
 tags: ["tax refund", "shopping", "airport", "money"]
 lede: "Eligible tourists can reclaim part of the VAT on purchases made in China. Keep your receipts, shop at participating stores, and allow extra time at the airport to process the refund."
-cta_url: "https://www.klook.com/"
-cta_text: "Find shopping and city tours on Klook"
 faqs:
   - q: "Can tourists get a tax refund in China?"
     a: "Yes. Foreign tourists leaving China can claim a refund of the value-added tax on eligible purchases made at participating stores, provided they spend at least 500 RMB in one store on the same day."

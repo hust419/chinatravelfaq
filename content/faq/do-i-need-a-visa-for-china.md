@@ -7,8 +7,6 @@ slug: "do-i-need-a-visa-for-china"
 categories: ["Before You Go"]
 tags: ["visa", "entry", "transit"]
 lede: "It depends on your passport. Citizens of many countries now enter China visa-free for up to 30 days, while US, UK, Canadian and several other passports still need a visa in advance."
-cta_url: "https://www.klook.com/"
-cta_text: "Compare flights and hotels on Klook"
 faqs:
   - q: "Do I need a visa to visit China?"
     a: "It depends on your nationality. Citizens of many European, Asian and Gulf countries can enter visa-free for tourism or business for up to 30 days. Passports from the US, UK, Canada, India and a few others still require a visa issued before arrival."

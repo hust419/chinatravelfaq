@@ -7,8 +7,6 @@ slug: "how-to-ride-china-high-speed-rail"
 categories: ["Getting Around"]
 tags: ["train", "rail", "transport", "booking"]
 lede: "China's high-speed rail is fast, cheap and easy once you know the system. Book on Trip.com or 12306, bring your passport, and arrive at the station 45 minutes early."
-cta_url: "https://www.klook.com/"
-cta_text: "Book rail and tours on Klook"
 faqs:
   - q: "How do I book high-speed rail tickets as a foreigner?"
     a: "Trip.com is the easiest option for foreigners — it accepts international cards and does not require a Chinese phone number. The official 12306 app works too, but passport verification can be fiddly and payment may require a local card."

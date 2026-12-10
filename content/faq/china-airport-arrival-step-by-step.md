@@ -7,8 +7,6 @@ slug: "china-airport-arrival-step-by-step"
 categories: ["Before You Go"]
 tags: ["airport", "arrival", "immigration", "transit"]
 lede: "Arriving in China is straightforward if you know the sequence: health check, immigration, baggage claim, customs, then ground transport. Have your passport and hotel address ready."
-cta_url: "https://www.klook.com/"
-cta_text: "Book airport transfers on Klook"
 faqs:
   - q: "What do I need at Chinese immigration?"
     a: "Have your passport (valid for at least six months), your completed arrival card if required, and the address of where you are staying. Officers may ask about your purpose of visit and onward or return plans."

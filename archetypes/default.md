@@ -7,8 +7,9 @@ slug: "{{ .Name }}"
 categories: ["Before You Go"]
 tags: []
 lede: "One or two sentences that answer the core question directly, placed before the details."
-cta_url: ""
+cta_url: ""          # optional: leave empty to hide the CTA box entirely
 cta_text: ""
+cta_note: ""         # optional disclosure line, only if a link is monetised
 faqs:
   - q: "First common question?"
     a: "Direct answer. Include a specific detail or number."

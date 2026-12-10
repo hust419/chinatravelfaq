@@ -7,8 +7,6 @@ slug: "cash-exchange-and-atm-in-china"
 categories: ["Money and Payment"]
 tags: ["cash", "atm", "exchange", "rmb"]
 lede: "You will barely need cash in China's cities, but carrying a little RMB is smart insurance. Use major bank ATMs with an international card and exchange only at banks or official counters."
-cta_url: "https://www.klook.com/"
-cta_text: "Find China day tours on Klook"
 faqs:
   - q: "Can I use a foreign card at ATMs in China?"
     a: "Yes. Look for ATMs at Bank of China, ICBC or China Construction Bank that display UnionPay, Visa or Mastercard logos. Withdraw during bank hours in case the machine keeps your card."

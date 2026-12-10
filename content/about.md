@@ -20,7 +20,7 @@ China is one of the most rewarding destinations in the world, but it can be conf
 
 ## A note on links
 
-Some pages include booking links. If you use them, we may earn a small commission at no extra cost to you. This keeps the site free and lets us keep improving the guides. Our recommendations are independent — we do not sell placement.
+We do not currently use affiliate, sponsored or paid booking links, and no page on this site earns a commission. Where we point you to a service, it is because it is genuinely useful — usually the official website or app. If that ever changes, this page will say so before any such link appears.
 
 ## Not affiliated
 

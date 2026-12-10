@@ -33,10 +33,10 @@ This document lives in `content/` but is **not a published page** (plain `.md` w
 
 ## Phase 2 — weeks 7–18: 2 new long-tail articles per week
 
-Each entry: target long-tail keyword + affiliate opportunity.
+Each entry: target long-tail keyword + the question it answers.
 
-| Week | Working title | Target keyword | Affiliate |
-|------|---------------|----------------|-----------|
+| Week | Working title | Target keyword | Primary intent |
+|------|---------------|----------------|----------------|
 | W7 | Shanghai to Beijing sleeper vs bullet train | shanghai beijing train sleeper | Rail booking |
 | W8 | Can you use Apple Pay in China? | apple pay china tourists | Payment guide |
 | W9 | China SIM card vs eSIM 2026 | china sim card tourist | eSIM |

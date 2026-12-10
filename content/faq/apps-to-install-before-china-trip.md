@@ -7,8 +7,6 @@ slug: "apps-to-install-before-china-trip"
 categories: ["Before You Go"]
 tags: ["apps", "preparation", "tools", "travel"]
 lede: "Install and test your apps at home: Alipay, WeChat, DiDi, Amap, a translation app, Trip.com and a VPN. China's app ecosystem runs on phones, so a prepared phone is your best travel tool."
-cta_url: "https://www.klook.com/"
-cta_text: "Book China experiences on Klook"
 faqs:
   - q: "Which apps do I absolutely need in China?"
     a: "Alipay and WeChat Pay for payments, DiDi for taxis, Amap or Baidu Maps for navigation, a translation app, Trip.com or 12306 for trains and hotels, and a VPN if you need Google or WhatsApp."

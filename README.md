@@ -59,7 +59,7 @@ hugo new faq/your-slug.md
 Then edit the file:
 1. Set `draft: false`.
 2. Fill `description`, `lede`, `categories` (one of the four exact names below) and 3 `faqs` Q&A pairs.
-3. Optionally set `cta_url` / `cta_text` for the affiliate box.
+3. (Optional) `cta_url` / `cta_text` add a CTA box at the end of the article. Leave them empty — the box is hidden by default.
 4. `single.html` generates the JSON-LD automatically — do **not** hand-write schema.
 
 **The four exact category names** (must match the menu in `hugo.toml`):
@@ -69,7 +69,7 @@ Then edit the file:
 
 - [ ] Change `baseURL` in `hugo.toml` to your real domain (keep trailing slash).
 - [ ] Replace the placeholder `google-site-verification` code in `layouts/_partials/head.html`, or remove that block.
-- [ ] Fill in real affiliate `cta_url` values (Klook / GetYourGuide / Trip.com) in the articles.
+- [ ] The articles ship with **no affiliate or booking links**. If you later join an affiliate programme, set `cta_url`, `cta_text` and `cta_note` (the disclosure line), and update `content/about.md` + `content/terms.md` to match.
 - [ ] Verify visa and tax-refund facts against official sources — these change often.
 - [ ] Publish gradually: 2–3 guides per week (see `content-calendar.md`). Do not dump all 11 at once.
 

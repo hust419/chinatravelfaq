@@ -35,11 +35,14 @@
     {{ .Content }}
   </div>
 
+  {{/* Optional CTA box. Renders only when an article sets cta_url.
+       The disclosure line is opt-in via cta_note so the site never claims a
+       commission it does not actually earn. */}}
   {{ with .Params.cta_url }}
   <div class="cta-box">
-    <p><strong>Planning your trip?</strong> Compare trusted booking options and book with confidence.</p>
-    <a class="btn" href="{{ . }}" rel="noopener nofollow" target="_blank">{{ with $.Params.cta_text }}{{ . }}{{ else }}Find the best deals →{{ end }}</a>
-    <p class="muted small">We may earn a small commission at no extra cost to you. This helps keep our guides free.</p>
+    <p><strong>Planning your trip?</strong> {{ $.Params.cta_heading | default "Check the official source before you book." }}</p>
+    <a class="btn" href="{{ . }}" rel="noopener" target="_blank">{{ with $.Params.cta_text }}{{ . }}{{ else }}Learn more →{{ end }}</a>
+    {{ with $.Params.cta_note }}<p class="muted small">{{ . }}</p>{{ end }}
   </div>
   {{ end }}
 

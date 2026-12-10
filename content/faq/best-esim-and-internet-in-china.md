@@ -7,8 +7,6 @@ slug: "best-esim-and-internet-in-china"
 categories: ["Before You Go"]
 tags: ["esim", "internet", "vpn", "connectivity"]
 lede: "Buy an eSIM before you fly and install a VPN before you land. In China, Google, WhatsApp, Instagram and many Western sites are blocked, so a little preparation makes the difference between connected and cut off."
-cta_url: "https://www.klook.com/"
-cta_text: "Browse China travel passes on Klook"
 faqs:
   - q: "Will my phone work in China?"
     a: "Yes, as long as it is unlocked. Most modern phones support the bands used in China, but international roaming is expensive. An eSIM or local SIM is far cheaper and more reliable."

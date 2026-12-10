@@ -7,8 +7,6 @@ slug: "is-china-safe-for-tourists"
 categories: ["Safety and Practical"]
 tags: ["safety", "scams", "practical"]
 lede: "Yes — China is very safe for tourists, with low violent crime and visible police presence. The main risks are small scams and language misunderstandings, both easy to avoid with a little awareness."
-cta_url: "https://www.klook.com/"
-cta_text: "Book guided tours on Klook"
 faqs:
   - q: "Is China safe for solo and female travelers?"
     a: "Generally yes. Violent crime against tourists is rare, and public spaces are well monitored. Normal precautions apply, especially late at night and in unfamiliar areas."
