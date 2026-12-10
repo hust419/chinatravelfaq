@@ -52,4 +52,36 @@ defaultContentLanguage = "en"
   [markup.highlight]
     style = "github"
 
+# ============================================================
+# 第三方服务 ID —— 填上就会自动注入，留空则完全不输出代码
+# ============================================================
+[params]
+  # Google Analytics 4 衡量 ID，形如 G-XXXXXXXXXX
+  # 获取：analytics.google.com → 管理 → 数据流 → 网页数据流
+  googleAnalyticsID = ""
+
+  # Google AdSense 发布商 ID，形如 ca-pub-1234567890123456
+  # 获取：adsense.google.com → 账号 → 账号信息
+  adsenseClientID = ""
+
+  # Google Search Console 验证码（<meta> 方式的 content 值），可选
+  googleSiteVerification = ""
+
+# ============================================================
+# ads.txt —— AdSense 审核必查文件，由模板动态生成
+# 未填 adsenseClientID 时生成空文件（无副作用）
+# ============================================================
+[mediaTypes]
+  [mediaTypes."text/plain"]
+    suffixes = ["txt"]
+
+[outputFormats.ADSTXT]
+  mediaType = "text/plain"
+  baseName = "ads"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "ADSTXT"]
+
 # llms.txt 作为静态文件放在 static/llms.txt，随站点一起发布

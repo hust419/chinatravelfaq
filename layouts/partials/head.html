@@ -26,6 +26,25 @@
 
 <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
 
-{{ if .IsHome }}
-  <meta name="google-site-verification" content="REPLACE_WITH_YOUR_CODE_IF_NEEDED">
-{{ end }}
+{{- with .Site.Params.googleSiteVerification }}
+  <meta name="google-site-verification" content="{{ . }}">
+{{- end }}
+
+{{- /* ---------- Google Analytics 4 ---------- */}}
+{{- with .Site.Params.googleAnalyticsID }}
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '{{ . }}');
+</script>
+{{- end }}
+
+{{- /* ---------- Google AdSense ---------- */}}
+{{- with .Site.Params.adsenseClientID }}
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="{{ . }}">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}" crossorigin="anonymous"></script>
+{{- end }}
