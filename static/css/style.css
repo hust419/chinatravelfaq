@@ -165,3 +165,7 @@ a:hover { text-decoration: underline; }
 .page-intro { max-width: 68ch; margin: 0 0 16px; font-size: .97rem; line-height: 1.65; color: var(--muted); }
 .page-intro p { margin: 0 0 10px; }
 .page-intro p:last-child { margin-bottom: 0; }
+
+/* Related guides at the end of an article */
+.related { margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--line); }
+.related h2 { font-size: 1.25rem; margin: 0 0 16px; letter-spacing: -.01em; }

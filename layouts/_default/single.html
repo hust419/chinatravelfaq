@@ -12,6 +12,15 @@
     {{ $ld := dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" $desc "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" (dict "@type" "Organization" "name" .Site.Title) "publisher" (dict "@type" "Organization" "name" .Site.Title) "mainEntityOfPage" .Permalink }}
     <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
   {{ end }}
+
+  {{/* BreadcrumbList — enables breadcrumb rich results in Google SERP */}}
+  {{ $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" (.Site.Home.Permalink)) }}
+  {{ with .Params.categories }}
+    {{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" (index . 0) "item" (printf "%scategories/%s/" $.Site.BaseURL (index . 0 | urlize))) }}
+  {{ end }}
+  {{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add 1 (len $crumbs)) "name" .Title "item" .Permalink) }}
+  {{ $bc := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs }}
+  <script type="application/ld+json">{{ $bc | jsonify | safeJS }}</script>
 {{ end }}
 
 {{ define "main" }}
@@ -50,6 +59,40 @@
   <div class="tags">
     {{ range . }}<span class="tag">#{{ . }}</span>{{ end }}
   </div>
+  {{ end }}
+
+  {{/* Related guides: same category first, so every article links to its siblings.
+       This deepens internal linking and keeps visitors on the site longer. */}}
+  {{ $current := . }}
+  {{ $cat := "" }}
+  {{ with .Params.categories }}{{ $cat = index . 0 }}{{ end }}
+  {{ $pool := where .Site.RegularPages "Section" "faq" }}
+  {{ $related := slice }}
+  {{ range $pool }}
+    {{ if and $cat (ne .Permalink $current.Permalink) (in .Params.categories $cat) }}
+      {{ $related = $related | append . }}
+    {{ end }}
+  {{ end }}
+  {{/* If the category is small, top up from the whole guide library. */}}
+  {{ if lt (len $related) 3 }}
+    {{ range $pool }}
+      {{ if and (ne .Permalink $current.Permalink) (not (in $related .)) }}
+        {{ $related = $related | append . }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ with first 3 $related }}
+  <section class="related">
+    <h2>Related guides</h2>
+    <div class="list-grid">
+      {{ range . }}
+      <article class="list-card">
+        <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
+        {{ with .Params.lede }}<p>{{ . }}</p>{{ end }}
+      </article>
+      {{ end }}
+    </div>
+  </section>
   {{ end }}
 </article>
 
