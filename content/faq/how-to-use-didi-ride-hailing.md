@@ -14,6 +14,8 @@ faqs:
     a: "Usually not. Show the driver your destination in Chinese — the app displays it on screen — and keep your phone ready. Most rides require no real conversation."
   - q: "Is DiDi safe for tourists?"
     a: "Yes. Every ride is tracked, drivers are verified, and you can share your trip with contacts. Check the license plate and driver details before getting in."
+  - q: "What if the app puts my pickup point in the wrong place?"
+    a: "It happens — some travelers report the GPS pin landing far from where they stand. Drag the pin manually to your exact spot, or just hail a passing taxi. Canceling a ride may incur a small fee, so confirm the pickup location before the driver accepts."
 ---
 
 ## The short answer
@@ -29,3 +31,5 @@ Install **DiDi**, switch to English, link a card, and enter your destination in 
 ## Good to know
 
 > At airports and train stations, follow signs to the designated ride-hailing pick-up zone — random curbside pickups are often not allowed. If the app asks for a Chinese address, paste it exactly as written on your booking confirmation.
+>
+> **A common complaint:** the in-app GPS can be badly off — some travelers report the pin landing far from their actual location. Before confirming, drag the pickup pin to your exact position, and always check the driver's license plate. If the pin stays wrong, hailing a street taxi is often faster; note that canceling after a driver accepts can carry a fee.

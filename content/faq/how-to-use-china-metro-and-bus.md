@@ -14,6 +14,8 @@ faqs:
     a: "Yes in major cities. Metro signs are in Chinese and English, stations are numbered, and maps are color-coded. Buses can be harder, but navigation apps show exact stops in English."
   - q: "How much does a metro ride cost?"
     a: "Typically 3–8 RMB depending on distance, making it one of the cheapest systems in the world. Buses are usually a flat 1–2 RMB."
+  - q: "Do I need to queue for a paper ticket at the station?"
+    a: "No. Unlock a free city transit code in Alipay's Transport tab and scan it at the gate — many foreigners waste time lining up at ticket machines. Activate the code at your hotel, not at the gate during rush hour."
 ---
 
 ## The short answer
@@ -22,7 +24,7 @@ Activate a **transit QR code** in Alipay or WeChat before you travel, scan it at
 
 ## Details
 
-- **Setting up a transit code.** In Alipay, search "Transport" and choose your city; authorize the code and link a payment method. Repeat for each city, or use the national code where supported.
+- **Setting up a transit code.** In Alipay, open the **Transport** tab, switch the city at the top to where you actually are, then activate the metro/bus code and link a payment method. There is **no activation fee** — you only pay per ride. Repeat for each city, or use the national code where supported. Set it up in advance at your hotel; do not try to register at the gate in rush hour. A common mistake is showing the shop payment code at the gate — you need the code from the Transport section.
 - **Security checks.** Expect airport-style bag screening at metro entrances in most cities — even a small backpack goes through the scanner. Build in a few extra minutes.
 - **Reading the system.** Lines are identified by number and color, and platforms clearly show direction and the next station. Apps like Amap (高德地图) or Baidu Maps give step-by-step routes in English with real-time updates.
 

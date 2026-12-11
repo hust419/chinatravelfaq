@@ -14,6 +14,8 @@ faqs:
     a: "Carry a small amount of RMB as a backup — roughly 200–500 yuan. It is useful for taxis that will not take app payments, small stalls, and emergencies, though most daily spending is done by phone."
   - q: "Is Alipay or WeChat Pay better for tourists?"
     a: "Alipay is generally easier for foreigners: its international card support is more mature and the English interface is clearer. Many travelers set up both, since some merchants only display one type of QR code."
+  - q: "What about shared power banks?"
+    a: "You can rent one through Alipay's mini-app, but the interface is mostly in Chinese. After returning it, re-scan the code to end the rental, and check your bill — some travelers had to actively request their deposit back in the app."
 ---
 
 ## The short answer
@@ -25,6 +27,7 @@ Set up **Alipay** with your international card before you arrive, keep a little 
 - **Link a card before you go.** Download Alipay, register with your phone number, and add a Visa or Mastercard under "Bank Cards." Verify with a small test charge. Completing setup at home avoids awkward moments when you need SMS verification abroad.
 - **How QR payments work.** Most transactions are "scan to pay": you scan the merchant's code, enter the amount, and confirm. A foreign-card transaction usually incurs a small service fee (around 3%) above a certain amount — check the app for current thresholds.
 - **Where cash still wins.** Small vendors, rural areas, some taxis, and certain ticket machines may only take cash or local apps. Withdraw RMB from major bank ATMs (Bank of China, ICBC) using a UnionPay-enabled card.
+- **Shared power banks.** Rent one through the Alipay mini-app (the interface is mostly Chinese). When you return it, scan the code again to close the rental, and check your bill — some travelers only got their deposit back after actively requesting it in the app.
 
 ## Good to know
 
