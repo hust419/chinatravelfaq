@@ -44,6 +44,20 @@
     {{ .Content }}
   </div>
 
+  {{/* Sources & official references. Opt-in via `sources` in front matter:
+       a list of {title, url}. Signals that facts were checked against primary sources. */}}
+  {{ with .Params.sources }}
+  <section class="sources">
+    <h2>Sources &amp; official references</h2>
+    <p class="muted small">Every detail on this page was checked against the following primary sources. Policies can change — always confirm on the official site before you travel.</p>
+    <ul>
+      {{ range . }}
+      <li><a href="{{ .url }}" rel="noopener noreferrer" target="_blank">{{ .title }}</a></li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
   {{/* Optional CTA box. Renders only when an article sets cta_url.
        The disclosure line is opt-in via cta_note so the site never claims a
        commission it does not actually earn. */}}

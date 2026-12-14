@@ -14,9 +14,16 @@ faqs:
     a: "No. The Forbidden City, Tiananmen Square and Tiananmen Gate are three separate reservations. Holding a ticket to one does not give you access to the others. Book each one you plan to visit on its own."
   - q: "How far in advance can I reserve Tiananmen Gate?"
     a: "Tickets cover the next seven days and are released daily at 17:00. Each person may reserve once per visit day, and the gate is closed all day on Mondays (except public holidays)."
+sources:
+  - title: "天安门城楼参观预约 — 官方预约平台"
+    url: "https://www.tiananmenchenglou.com/"
+  - title: "天安门地区管理委员会 — 天安门广场预约服务"
+    url: "https://yuyue.tamgw.beijing.gov.cn/"
 ---
 
 ## The short answer
+
+> Visiting the palace too? See [Tiananmen Square, Gate and Forbidden City in One Day](/tiananmen-forbidden-city-one-day-route/) for how to chain all three in a single visit.
 
 Tiananmen Gate is **reservation-only** — there is no same-day ticket and no ticket booth. Book through the **official website (tiananmenchenglou.com)** or the official WeChat account / Jingtong mini-program, pick a time slot, and bring the **passport you registered with**. A Forbidden City or Tiananmen Square booking does **not** cover the gate.
 

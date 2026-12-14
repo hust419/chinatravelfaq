@@ -14,9 +14,18 @@ faqs:
     a: "Entry is only through the Meridian Gate (午门) on the south side; there is no other way in. The visit is one-way, south to north. You leave through the Gate of Divine Prowess (神武门) at the north or the East Glorious Gate (东华门) on the east."
   - q: "Is the Forbidden City ticket the same as the Tiananmen ticket?"
     a: "No. The Palace Museum, Tiananmen Square and Tiananmen Gate are three separate reservations. A Forbidden City ticket does not by itself get you into the square or onto the gate tower — book each one you plan to visit."
+sources:
+  - title: "The Palace Museum — official visitor information (English)"
+    url: "https://intl.dpm.org.cn/visit.html?l=en"
+  - title: "The Palace Museum — official booking site (English)"
+    url: "https://bookingticket.dpm.org.cn/"
+  - title: "故宫博物院官网 — 开放时间、订票与参观须知 (Chinese)"
+    url: "https://www.dpm.org.cn/Visit.html"
 ---
 
 ## The short answer
+
+> Want to combine this with Tiananmen? See [Tiananmen Square, Gate and Forbidden City in One Day](/tiananmen-forbidden-city-one-day-route/) for the exact walking order and booking strategy.
 
 The **Palace Museum (Forbidden City)** is reservation-only: no tickets are sold at the door, daily visitors are capped at **40,000**, and everyone enters through a **single gate**. Book online from **20:00 seven days before** your visit using your **passport number**, then scan that passport at the entrance. It is **closed on Mondays** (except public holidays). Book early — popular dates sell out fast.
 
