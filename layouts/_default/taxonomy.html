@@ -1,15 +1,36 @@
 {{ define "main" }}
+{{ $isDestination := eq .Data.Plural "destinations" }}
 <header class="page-header">
   <h1>{{ .Title }}</h1>
-  <p class="muted">Browse guides by category</p>
+  {{ with .Content }}<div class="page-intro">{{ . }}</div>{{ end }}
+  {{ if not .Content }}<p class="muted">{{ if $isDestination }}Browse guides by city and region{{ else }}Browse guides by category{{ end }}</p>{{ end }}
 </header>
 
-<div class="list-grid">
-  {{ range .Data.Terms.Alphabetical }}
-    <article class="list-card">
-      <h2><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></h2>
-      <p class="muted">{{ .Count }} guide{{ if ne .Count 1 }}s{{ end }}</p>
-    </article>
-  {{ end }}
-</div>
+{{ if $isDestination }}
+  {{/* List every city that has a content page, even ones with no guides yet,
+       so readers can see what is covered and what is on the way. Ordered by weight. */}}
+  {{ $destPage := site.GetPage "/destinations" }}
+  <div class="card-grid dest-grid">
+    {{ range $destPage.Pages }}
+      {{ $n := len .Pages }}
+      <a class="card dest-card" href="{{ .RelPermalink }}">
+        <span class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        </span>
+        <h3>{{ .Title }}</h3>
+        <p class="muted dest-count">{{ if gt $n 0 }}{{ $n }} guide{{ if ne $n 1 }}s{{ end }}{{ else }}Guides in progress{{ end }}</p>
+        {{ with .Params.description }}<p class="dest-desc">{{ . | plainify | truncate 110 }}</p>{{ end }}
+      </a>
+    {{ end }}
+  </div>
+{{ else }}
+  <div class="list-grid">
+    {{ range .Data.Terms.Alphabetical }}
+      <article class="list-card">
+        <h2><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></h2>
+        <p class="muted">{{ .Count }} guide{{ if ne .Count 1 }}s{{ end }}</p>
+      </article>
+    {{ end }}
+  </div>
+{{ end }}
 {{ end }}

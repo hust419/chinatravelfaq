@@ -36,6 +36,7 @@
   <p class="post-meta">
     <time datetime="{{ .Date.Format "2006-01-02" }}">Updated {{ .Date.Format "January 2, 2006" }}</time>
     {{ with .Params.categories }} · <span class="tag">{{ index . 0 }}</span>{{ end }}
+    {{ with .Params.destinations }} · <a class="tag tag-place" href="{{ "/destinations/" | relURL }}{{ index . 0 | urlize }}/">{{ index . 0 }}</a>{{ end }}
   </p>
 
   {{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
@@ -77,15 +78,22 @@
   </div>
   {{ end }}
 
-  {{/* Related guides: same category first, so every article links to its siblings.
-       This deepens internal linking and keeps visitors on the site longer. */}}
+  {{/* Related guides: same destination first (city guides belong together), then same
+       category, then the rest of the library. Keeps every article linked to its siblings. */}}
   {{ $current := . }}
   {{ $cat := "" }}
   {{ with .Params.categories }}{{ $cat = index . 0 }}{{ end }}
+  {{ $dest := "" }}
+  {{ with .Params.destinations }}{{ $dest = index . 0 }}{{ end }}
   {{ $pool := where .Site.RegularPages "Section" "faq" }}
   {{ $related := slice }}
   {{ range $pool }}
-    {{ if and $cat (ne .Permalink $current.Permalink) (in .Params.categories $cat) }}
+    {{ if and $dest (ne .Permalink $current.Permalink) (in .Params.destinations $dest) }}
+      {{ $related = $related | append . }}
+    {{ end }}
+  {{ end }}
+  {{ range $pool }}
+    {{ if and $cat (ne .Permalink $current.Permalink) (not (in $related .)) (in .Params.categories $cat) }}
       {{ $related = $related | append . }}
     {{ end }}
   {{ end }}

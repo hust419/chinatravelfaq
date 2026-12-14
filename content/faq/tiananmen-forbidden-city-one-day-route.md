@@ -7,6 +7,7 @@ description: "How to visit Tiananmen Square, climb Tiananmen Gate and tour the F
 slug: "tiananmen-forbidden-city-one-day-route"
 categories: ["Before You Go"]
 tags: ["beijing", "tiananmen", "forbidden-city", "reservation", "route", "first-trip"]
+destinations: ["Beijing"]
 lede: "Three sites, three separate reservations, one direction of travel. The order is fixed, and one booking trick lets a single ticket cover two of them."
 faqs:
   - q: "Do I need a separate reservation for Tiananmen Square if I booked the Forbidden City?"

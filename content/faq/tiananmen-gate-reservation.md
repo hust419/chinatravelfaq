@@ -7,6 +7,7 @@ description: "A step-by-step guide for foreign visitors to Tiananmen Gate in Bei
 slug: "tiananmen-gate-reservation"
 categories: ["Before You Go"]
 tags: ["beijing", "tiananmen", "reservation", "attractions"]
+destinations: ["Beijing"]
 lede: "You cannot buy a ticket for Tiananmen Gate at the door, and a Forbidden City ticket does not get you in. The gate needs its own advance, real-name reservation — here is exactly how to book it."
 faqs:
   - q: "Can I book Tiananmen Gate on the day of my visit?"

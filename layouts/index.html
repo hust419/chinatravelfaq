@@ -9,6 +9,7 @@
   <h2>Explore by topic</h2>
   <div class="card-grid">
     {{ range .Site.Menus.main }}
+      {{ if in .URL "/destinations/" }}{{ continue }}{{ end }}
       <a class="card" href="{{ .URL }}">
         <span class="card-icon">
           {{ if eq .Name "Before You Go" }}
@@ -22,6 +23,25 @@
           {{ end }}
         </span>
         <h3>{{ .Name }}</h3>
+      </a>
+    {{ end }}
+  </div>
+  <p><a class="muted" href="{{ "/categories/" | relURL }}">All topics →</a></p>
+</section>
+
+<section class="destinations">
+  <h2>Explore by destination</h2>
+  <p class="muted section-note">Place-specific guides. The topic guides above apply everywhere in China; these cover the details of one city.</p>
+  <div class="card-grid dest-grid">
+    {{ range (site.GetPage "/destinations").Pages }}
+      {{ $n := len .Pages }}
+      <a class="card dest-card" href="{{ .RelPermalink }}">
+        <span class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        </span>
+        <h3>{{ .Title }}</h3>
+        <p class="muted dest-count">{{ if gt $n 0 }}{{ $n }} guide{{ if ne $n 1 }}s{{ end }}{{ else }}Guides in progress{{ end }}</p>
+        {{ with .Params.description }}<p class="dest-desc">{{ . | plainify | truncate 110 }}</p>{{ end }}
       </a>
     {{ end }}
   </div>

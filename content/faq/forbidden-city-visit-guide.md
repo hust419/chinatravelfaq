@@ -7,6 +7,7 @@ description: "A complete official-source guide for foreign visitors to the Palac
 slug: "forbidden-city-visit-guide"
 categories: ["Before You Go"]
 tags: ["beijing", "forbidden-city", "reservation", "attractions"]
+destinations: ["Beijing"]
 lede: "The Forbidden City sells no tickets at the door, caps daily visitors at 40,000, and only lets you in through one gate. Book seven days ahead at 20:00 with your passport, then follow this one-way route."
 faqs:
   - q: "How far in advance do I need to book the Forbidden City?"

@@ -12,10 +12,11 @@ defaultContentLanguage = "en"
 [pagination]
   pagerSize = 12
 
-# 分类体系
+# 分类体系：category 按主题，destination 按城市/地区，两个维度互相独立
 [taxonomies]
   category = "categories"
   tag = "tags"
+  destination = "destinations"
 
 # 生成 sitemap
 [sitemap]
@@ -43,6 +44,11 @@ defaultContentLanguage = "en"
   name = "Safety and Practical"
   url = "/categories/safety-and-practical/"
   weight = 40
+
+[[menu.main]]
+  name = "Destinations"
+  url = "/destinations/"
+  weight = 50
 
 # Markdown 渲染设置
 [markup]

@@ -12,6 +12,8 @@
   {{- $skip := false }}
   {{- if eq .Kind "term" }}
     {{- if eq .Data.Singular "tag" }}{{ $skip = true }}{{ end }}
+    {{- /* Destination placeholders with no guides yet are noindex, so leave them out too. */}}
+    {{- if and (eq .Data.Singular "destination") (eq (len .Pages) 0) }}{{ $skip = true }}{{ end }}
   {{- end }}
   {{- if eq .Kind "taxonomy" }}
     {{- if eq .Data.Plural "tags" }}{{ $skip = true }}{{ end }}

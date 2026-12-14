@@ -11,6 +11,8 @@
   {{- if eq .Kind "term" }}
     {{- if eq .Data.Singular "tag" }}
       {{- $desc = printf "Guides tagged “%s” on China Travel FAQ — practical answers for foreigners travelling to China." .Title }}
+    {{- else if eq .Data.Singular "destination" }}
+      {{- $desc = printf "China travel guides for %s: reservations, routes and rules checked against official sources, written for foreign visitors." .Title }}
     {{- else }}
       {{- $desc = printf "%s guides for travellers visiting China — visas, payments, transport, apps and safety, answered in plain English." .Title }}
     {{- end }}
@@ -28,6 +30,8 @@
 {{- $noindex := false }}
 {{- if eq .Kind "term" }}
   {{- if eq .Data.Singular "tag" }}{{ $noindex = true }}{{ end }}
+  {{- /* A destination page with no guides yet is a placeholder: keep it out of the index. */}}
+  {{- if and (eq .Data.Singular "destination") (eq (len .Pages) 0) }}{{ $noindex = true }}{{ end }}
 {{- end }}
 {{- if eq .Kind "taxonomy" }}
   {{- if eq .Data.Plural "tags" }}{{ $noindex = true }}{{ end }}

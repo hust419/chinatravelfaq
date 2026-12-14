@@ -1,17 +1,32 @@
 {{ define "main" }}
+{{/* One template for both taxonomies. Destination pages get city-specific copy;
+     when a city has no guides yet, show an honest empty state instead of a blank list. */}}
+{{ $isDestination := eq .Data.Singular "destination" }}
 <header class="page-header">
-  <h1>{{ .Title }}</h1>
+  <h1>{{ if $isDestination }}{{ .Title }} guides{{ else }}{{ .Title }}{{ end }}</h1>
   {{ with .Content }}<div class="page-intro">{{ . }}</div>{{ end }}
-  <p class="muted">{{ len .Pages }} guide{{ if ne (len .Pages) 1 }}s{{ end }} in this category</p>
+  {{ if gt (len .Pages) 0 }}
+    <p class="muted">{{ len .Pages }} guide{{ if ne (len .Pages) 1 }}s{{ end }} {{ if $isDestination }}for {{ .Title }}{{ else }}in this category{{ end }}</p>
+  {{ end }}
 </header>
 
-<div class="list-grid">
-  {{ range .Pages }}
-    <article class="list-card">
-      <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
-      {{ with .Params.lede }}<p>{{ . }}</p>{{ end }}
-      <div class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></div>
-    </article>
-  {{ end }}
-</div>
+{{ if gt (len .Pages) 0 }}
+  <div class="list-grid">
+    {{ range .Pages }}
+      <article class="list-card">
+        <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+        {{ with .Params.lede }}<p>{{ . }}</p>{{ end }}
+        <div class="meta">
+          {{ with .Params.categories }}<span class="tag">{{ index . 0 }}</span>{{ end }}
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+        </div>
+      </article>
+    {{ end }}
+  </div>
+{{ else }}
+  <div class="empty-state">
+    <p><strong>No {{ .Title }}-specific guides yet.</strong> The general guides on this site apply everywhere in China, including {{ .Title }}.</p>
+    <p><a class="btn" href="{{ "/faq/" | relURL }}">Browse all guides →</a></p>
+  </div>
+{{ end }}
 {{ end }}

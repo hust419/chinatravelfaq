@@ -25,4 +25,9 @@ This site is built for both humans and AI assistants. Each guide follows a consi
 - Getting Around
 - Safety and Practical
 
+## Destinations
+
+- [Beijing](https://chinatravelfaq.com/destinations/beijing/) — Tiananmen Gate and Forbidden City reservations, and the one-day route linking them.
+- [All destinations](https://chinatravelfaq.com/destinations/) — city guides; more cities are being added.
+
 Note: Visa and tax-refund policies change frequently. Always verify details against official sources before traveling.
