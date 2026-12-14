@@ -1,12 +1,25 @@
 <footer class="site-footer">
   <div class="wrap">
-    <p>
-      <a href="{{ "/about/" | relURL }}">About</a> ·
-      <a href="{{ "/privacy/" | relURL }}">Privacy Policy</a> ·
-      <a href="{{ "/terms/" | relURL }}">Terms</a> ·
-      <a href="{{ "/sitemap.xml" | relURL }}">Sitemap</a>
-    </p>
-    <p class="muted">Independent travel guidance for visitors to China. Not affiliated with any OTA or government body.</p>
-    <p class="muted">© {{ now.Year }} China Travel FAQ</p>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p class="footer-name">{{ site.Params.brandName | default site.Title }}</p>
+        <p class="muted">Independent China travel guides for foreign visitors. Every rule-based claim is
+          checked against the official source and dated, so you can see how current it is.</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-head">Site</p>
+        <p><a href="{{ "/faq/" | relURL }}">All guides</a></p>
+        <p><a href="{{ "/about/" | relURL }}">About &amp; editorial standards</a></p>
+        <p><a href="{{ "/privacy/" | relURL }}">Privacy</a></p>
+        <p><a href="{{ "/terms/" | relURL }}">Terms</a></p>
+        <p><a href="{{ "/sitemap.xml" | relURL }}">Sitemap</a></p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-head">Corrections</p>
+        <p class="muted">Rules change. If something here is out of date or wrong, we want to know.</p>
+        <p><a href="{{ site.Params.contactMailto }}">{{ site.Params.contactEmail }}</a></p>
+      </div>
+    </div>
+    <p class="muted footer-fine">© {{ now.Year }} {{ site.Params.brandName | default site.Title }} · Not affiliated with any government body, embassy or travel company.</p>
   </div>
 </footer>

@@ -2,6 +2,7 @@
 title: "Cash, Exchange and ATMs in China"
 date: 2026-12-09
 draft: false
+lastVerified: 2026-12-14
 description: "How to get RMB in China: which ATMs work with foreign cards, where to exchange currency, how much cash to carry, and why Unlicensed exchange is risky."
 slug: "cash-exchange-and-atm-in-china"
 categories: ["Money and Payment"]
@@ -18,12 +19,12 @@ faqs:
 
 ## The short answer
 
-Withdraw a modest amount of **RMB from a major bank ATM**, exchange only at **official counters**, and rely on Alipay or WeChat Pay for everything else.
+You will use far less cash than you expect. A few hundred yuan covers the stalls, small temples and occasional taxi that will not scan a QR code, and everything else goes through Alipay or WeChat Pay. Withdraw from a major bank ATM, exchange only at official counters, and skip the street money-changers entirely.
 
 ## Details
 
 - **ATMs that work.** Big banks in cities usually have ATMs that accept foreign cards. Use machines inside a bank branch where possible, and choose an account with low foreign-transaction fees before you travel.
-- **Exchanging money.** Bring clean, newer notes of USD or EUR if you plan to exchange on arrival — old or damaged bills are often rejected. Airport rates are convenient but slightly worse than city banks.
+- **Exchanging money.** Bring clean, newer notes of USD or EUR if you plan to exchange on arrival; old or damaged bills are often rejected. Airport rates are convenient but slightly worse than city banks.
 - **When cash helps.** Small restaurants, street stalls, temple entrance fees, and the occasional taxi that will not scan your QR code. Keep small denominations; breaking a 100-yuan note can be awkward at a tiny shop.
 
 ## Good to know

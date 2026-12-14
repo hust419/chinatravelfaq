@@ -57,10 +57,16 @@ defaultContentLanguage = "en"
 # ============================================================
 [params]
   # 首页 title 的后半句，保持简短（整条 title 建议 60 字符内）
-  tagline = "Practical Answers for Foreign Visitors"
+  tagline = "Field-Checked Guides for Foreign Visitors"
 
   # 全站兜底 description（首页用 content/_index.md 里的，其余页面无自带描述时用它）
-  description = "Practical, up-to-date answers to the questions every foreign traveler has about visiting China — visas, payments, transport, eSIM, safety and more."
+  description = "China travel guides written for foreign visitors and checked against official sources — visas, payments, transport, eSIM, safety and more."
+
+  # 品牌：审核标识与纠错邮箱
+  brandName = "China Travel FAQ"
+  reviewStandard = "Field-Checked"
+  contactEmail = "rentb419@gmail.com"
+  contactMailto = "mailto:rentb419@gmail.com?subject=China%20Travel%20FAQ%20%E2%80%94%20correction%20or%20update"
 
   # Google Analytics 4 衡量 ID，形如 G-XXXXXXXXXX
   # 获取：analytics.google.com → 管理 → 数据流 → 网页数据流

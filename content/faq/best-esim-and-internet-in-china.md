@@ -2,6 +2,7 @@
 title: "Best eSIM and Internet Options in China"
 date: 2026-12-09
 draft: false
+lastVerified: 2026-12-14
 description: "How to stay connected in China: eSIMs, local SIM cards, and the VPNs you need to install before you arrive to reach Google, WhatsApp and Instagram."
 slug: "best-esim-and-internet-in-china"
 categories: ["Before You Go"]
@@ -27,9 +28,9 @@ Buy a **travel eSIM** (for example from a major eSIM provider) before you fly, a
 ## Details
 
 - **eSIM for data.** Travel eSIMs with China coverage start cheaply and activate on arrival. They typically route through a provider that keeps you on a workable network, and you keep your physical SIM slot free. Activation usually requires only a QR code and a data connection at startup.
-- **Local SIM cards.** China Mobile, China Unicom and China Telecom sell tourist SIMs at the airport. Bring your passport — registration is mandatory. Data is inexpensive, but these SIMs are subject to the same network restrictions as any mainland connection.
+- **Local SIM cards.** China Mobile, China Unicom and China Telecom sell tourist SIMs at the airport. Bring your passport, registration is mandatory. Data is inexpensive, but these SIMs are subject to the same network restrictions as any mainland connection.
 - **The Great Firewall.** Google Search, Gmail, YouTube, WhatsApp, Instagram, Facebook and X are blocked, as are many news and cloud services. A VPN is the standard workaround, but its effectiveness fluctuates, so install more than one and test before you travel.
-- **Data you will actually use.** Mobile data via eSIM is usually the most reliable connection — one traveler on a 25-day trip bought 50 GB and used just 14 GB. Coverage is strong in cities and on trains; expect brief dead zones in a few places, such as near some rural railway stations.
+- **Data you will actually use.** Mobile data via eSIM is usually the most reliable connection; one traveler on a 25-day trip bought 50 GB and used just 14 GB. Coverage is strong in cities and on trains; expect brief dead zones in a few places, such as near some rural railway stations.
 - **Phone compatibility.** Some travelers report Google/Pixel phones failing to connect to hotel or cafe WiFi in China even with a VPN, while other devices connect normally. If you rely on a Pixel, prioritize a data eSIM over WiFi, and test everything at home before departure.
 
 ## Good to know

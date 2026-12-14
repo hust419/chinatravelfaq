@@ -2,6 +2,7 @@
 title: "Apps to Install Before Your China Trip"
 date: 2026-12-09
 draft: false
+lastVerified: 2026-12-14
 description: "The essential app stack for a smooth trip to China: payments, maps, translation, ride-hailing, booking and a VPN — all set up before you land."
 slug: "apps-to-install-before-china-trip"
 categories: ["Before You Go"]
@@ -18,7 +19,7 @@ faqs:
 
 ## The short answer
 
-Prepare your phone at home. Install **Alipay**, **WeChat**, **DiDi**, **Amap**, a **translation app**, **Trip.com** and a **VPN** — then log in and test each one before departure.
+Do your app setup at home, not on arrival. Alipay and WeChat for paying, DiDi for taxis, Amap for finding your way, a translation app with an offline Chinese pack, Trip.com for trains and hotels, and a VPN if you need Google or WhatsApp. Log into each one while you still have a reliable connection, because several of them are hard to install once you are inside China.
 
 ## Details
 
@@ -28,4 +29,4 @@ Prepare your phone at home. Install **Alipay**, **WeChat**, **DiDi**, **Amap**, 
 
 ## Good to know
 
-> Keep your phone charged — almost every part of travel in China, from paying to hailing a ride, runs through a phone. Carry a power bank, and enable Roaming or install your eSIM before landing so you can complete any last-minute setup.
+> Keep your phone charged; almost every part of travel in China, from paying to hailing a ride, runs through a phone. Carry a power bank, and enable Roaming or install your eSIM before landing so you can complete any last-minute setup.

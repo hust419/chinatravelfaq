@@ -2,6 +2,7 @@
 title: "Is China Safe for Tourists?"
 date: 2026-12-09
 draft: false
+lastVerified: 2026-12-14
 description: "China is one of the safest countries for travelers, but a few common scams and practical precautions are worth knowing before you go."
 slug: "is-china-safe-for-tourists"
 categories: ["Safety and Practical"]
@@ -18,14 +19,14 @@ faqs:
 
 ## The short answer
 
-China is **among the safest destinations** in the world for travelers. With a few basic precautions — use official transport, confirm prices, and keep your documents safe — you are very unlikely to run into trouble.
+Yes, and by a wide margin. Violent crime against visitors is rare, streets are busy well into the night, and camera coverage in public areas is dense. The things that actually trip people up are small: an overpriced taxi, a tea-house invitation, a swapped QR code. All of them are avoidable if you know what they look like.
 
 ## Details
 
 - **Everyday safety.** Streets are well lit and heavily monitored, and petty theft is uncommon by tourist standards. Large cities feel safe late into the evening, though it pays to stay in busy areas.
 - **Common scams.** The usual tricks include inflated bills at "tea ceremonies" or art-student invitations, unmetered taxis, and vendors swapping QR payment codes. If a stranger insists on taking you somewhere, politely decline. Check that the price on the screen matches what you agreed.
-- **Health and documents.** Tap water is not safe to drink — stick to bottled or boiled water. Carry a copy of your passport photo page, and keep your insurance and embassy contact details offline.
+- **Health and documents.** Tap water is not safe to drink; stick to bottled or boiled water. Carry a copy of your passport photo page, and keep your insurance and embassy contact details offline.
 
 ## Good to know
 
-> Save emergency numbers (110 police, 120 ambulance, 119 fire) in your phone before you go. If you need help, approach uniformed police or staff at a hotel — most large hotels have English-speaking reception.
+> Save emergency numbers (110 police, 120 ambulance, 119 fire) in your phone before you go. If you need help, approach uniformed police or staff at a hotel; most large hotels have English-speaking reception.

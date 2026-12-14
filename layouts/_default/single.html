@@ -40,6 +40,8 @@
 
   {{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
 
+  {{ partial "review-badge.html" . }}
+
   <div class="post-body">
     {{ .Content }}
   </div>

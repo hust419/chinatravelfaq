@@ -2,6 +2,7 @@
 title: "How to Use DiDi (Ride-Hailing) in China"
 date: 2026-12-09
 draft: false
+lastVerified: 2026-12-14
 description: "How foreigners can use DiDi in China: English interface, linking an international card, setting a pickup point, and staying safe on the ride."
 slug: "how-to-use-didi-ride-hailing"
 categories: ["Getting Around"]
@@ -25,11 +26,11 @@ Install **DiDi**, switch to English, link a card, and enter your destination in 
 ## Details
 
 - **Setup.** Download DiDi, register with your phone number, and add an international card under payment. In settings, select English as the language. Set a default pickup point to speed things up.
-- **Booking a ride.** Choose a service level — "Express" is the everyday option, "Premier" is a nicer car, and "Hitch" is a cheap shared ride. Show the driver the on-screen Chinese address and confirm the car's plate.
+- **Booking a ride.** Choose a service level; "Express" is the everyday option, "Premier" is a nicer car, and "Hitch" is a cheap shared ride. Show the driver the on-screen Chinese address and confirm the car's plate.
 - **Paying and safety.** Fares are charged automatically to your card, and you can rate the driver. Use the in-app "Share Trip" feature, especially at night or when traveling solo.
 
 ## Good to know
 
-> At airports and train stations, follow signs to the designated ride-hailing pick-up zone — random curbside pickups are often not allowed. If the app asks for a Chinese address, paste it exactly as written on your booking confirmation.
+> At airports and train stations, follow signs to the designated ride-hailing pick-up zone; random curbside pickups are often not allowed. If the app asks for a Chinese address, paste it exactly as written on your booking confirmation.
 >
-> **A common complaint:** the in-app GPS can be badly off — some travelers report the pin landing far from their actual location. Before confirming, drag the pickup pin to your exact position, and always check the driver's license plate. If the pin stays wrong, hailing a street taxi is often faster; note that canceling after a driver accepts can carry a fee.
+> **A common complaint:** the in-app GPS can be badly off; some travelers report the pin landing far from their actual location. Before confirming, drag the pickup pin to your exact position, and always check the driver's license plate. If the pin stays wrong, hailing a street taxi is often faster; note that canceling after a driver accepts can carry a fee.

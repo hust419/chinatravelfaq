@@ -1,0 +1,17 @@
+{{/* Field-Checked review badge.
+     Shows the reader that this page was verified against primary sources,
+     and when. Rendered only when an article sets `lastVerified`. */}}
+{{ with .Params.lastVerified }}
+  {{ $d := . }}
+  {{ if not (reflect.IsMap .) }}
+    {{ $d = time.AsTime . }}
+  {{ end }}
+  <section class="review-badge" aria-label="Editorial review status">
+    <span class="review-seal" aria-hidden="true">✓</span>
+    <div>
+      <p class="review-title">{{ site.Params.reviewStandard | default "Field-Checked" }} <span class="review-dot">·</span> Last verified {{ $d.Format "2 January 2006" }}</p>
+      <p class="review-sub">Checked against the official sources listed at the end of this guide. Spotted something out of date?
+        <a href="{{ site.Params.contactMailto }}">Tell us</a> — corrections are published within a few days.</p>
+    </div>
+  </section>
+{{ end }}

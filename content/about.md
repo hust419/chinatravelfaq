@@ -1,27 +1,38 @@
 ---
-title: "About"
+title: "About China Travel FAQ"
 date: 2026-12-09
+lastmod: 2026-12-14
 draft: false
-description: "Why China Travel FAQ exists and how we keep our guides accurate and useful."
+description: "How China Travel FAQ researches, verifies and corrects its guides, and how to report an error."
 slug: "about"
+lastVerified: 2026-12-14
 ---
 
-## Why this site exists
+## What this site is
 
-China is one of the most rewarding destinations in the world, but it can be confusing for first-time visitors. The rules around visas, payments, transport and apps change quickly, and most guides are either outdated or written in hard-to-translate Chinese.
+China Travel FAQ answers the questions foreign visitors actually ask, in English, without the marketing filler. It started as a set of notes for friends who were visiting for the first time and could not find straight answers about visas, phone payments or train tickets. Those notes became this site.
 
-**China Travel FAQ** collects the questions travelers actually ask and answers them clearly, in English, in one consistent format. Each guide follows the same structure — a direct answer up front, supporting details, and a short "good to know" section — so you can find what you need in seconds.
+The format is deliberate. Every guide opens with a direct answer, then the detail you need to act on it, then the exceptions. You should be able to read the first two paragraphs and know what to do.
 
-## How we keep it accurate
+## The Field-Checked standard
 
-- Every guide is reviewed against official sources where rules are involved (visas, tax refunds, transit policies).
-- We date-stamp each article so you can see how current it is.
-- We flag policies that change often and tell you where to verify them.
+Every guide on this site carries a **Field-Checked** badge showing the date it was last verified.
 
-## A note on links
+- **Primary sources first.** Where a rule is involved, we go to the body that sets it: the National Immigration Administration for visas, the State Taxation Administration for refunds, the Palace Museum for its own ticketing, the Civil Aviation Administration for battery rules. We link to those sources at the foot of each guide so you can check for yourself.
+- **Dated, not "always up to date".** A page that claims to be current without saying when it was checked is not trustworthy. Each guide states the date it was verified. An older date is a signal to double-check before you rely on it.
+- **No invented specifics.** If we could not confirm a number, a price or a deadline from an official source, we say so in the text rather than guessing.
+- **Corrections are published.** When a reader points out an error, we verify it, fix the page, and update the verification date.
 
-We do not currently use affiliate, sponsored or paid booking links, and no page on this site earns a commission. Where we point you to a service, it is because it is genuinely useful — usually the official website or app. If that ever changes, this page will say so before any such link appears.
+## What we do not do
 
-## Not affiliated
+We do not sell tours, take booking commissions, or accept payment for placement in a guide. Where we name a service, it is because it is the official or practical option, and we link to it directly.
 
-This is an independent informational site. We are not connected to any government body, embassy, OTA, or travel company. For official rules, always consult the relevant embassy, airline, or government website.
+This is an independent site with no affiliation to any government body, embassy, airline or travel company. Official rules always override anything written here.
+
+## Found a mistake?
+
+Rules in China change often, and a guide can age badly in a few months. If you find something that is wrong or out of date, tell us.
+
+**Email: [rentb419@gmail.com](mailto:rentb419@gmail.com?subject=China%20Travel%20FAQ%20%E2%80%94%20correction%20or%20update)**
+
+Include the page, what you think is incorrect, and a link to the official source if you have one. Corrections are usually published within a few days, and the page's verification date is updated to reflect the change.

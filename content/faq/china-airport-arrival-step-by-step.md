@@ -2,6 +2,7 @@
 title: "China Airport Arrival: Step by Step"
 date: 2026-12-09
 draft: false
+lastVerified: 2026-12-14
 description: "What happens from the moment your plane lands in China — health declaration, immigration, baggage, customs and getting into the city."
 slug: "china-airport-arrival-step-by-step"
 categories: ["Before You Go"]
@@ -29,4 +30,4 @@ Keep your **passport**, **hotel address** and **onward plans** within reach. Fol
 
 ## Good to know
 
-> Save your hotel's name and address in Chinese on your phone — it makes showing taxi drivers and completing arrival forms much easier. Official taxi queues have staff in uniforms; ignore anyone offering a "special price."
+> Save your hotel's name and address in Chinese on your phone; it makes showing taxi drivers and completing arrival forms much easier. Official taxi queues have staff in uniforms; ignore anyone offering a "special price."

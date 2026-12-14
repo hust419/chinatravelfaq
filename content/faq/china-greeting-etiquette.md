@@ -2,7 +2,8 @@
 title: "Don't Hug: Greeting Etiquette for First-Timers in China"
 date: 2026-12-14
 draft: false
-description: "The casual side-hug that feels natural in the US reads as awkward in China. Here is what to do instead when meeting, greeting and saying goodbye."
+lastVerified: 2026-12-14
+description: "The casual side-hug that feels natural in the US reads as awkward in China. What to do instead when meeting, greeting and saying goodbye."
 slug: "china-greeting-etiquette"
 categories: ["Before You Go"]
 tags: ["etiquette", "culture", "greetings", "tips", "first-trip"]
@@ -18,19 +19,19 @@ faqs:
 
 ## The short answer
 
-In the US, a light side-hug is normal between female and male friends, when meeting someone you have known online for the first time, or when saying goodbye to a casual friend. **In China, skip it.** Physical greeting between new or casual acquaintances is uncommon and can come across as strange or uncomfortable. Smile, nod slightly, and — in business — offer a handshake.
+In the US, a light side-hug is normal between female and male friends, when meeting someone you have known online for the first time, or when saying goodbye to a casual friend. **In China, skip it.** Physical greeting between new or casual acquaintances is uncommon and can come across as strange or uncomfortable. Smile, nod slightly, and, in business; offer a handshake.
 
 ## Details
 
 - **Why it feels different.** In China, warmth in the early stages of a relationship is usually shown without physical contact. A friendly hug is not offensive, but it can be read as "too much too soon", or simply as awkward. The safe move is to let the other person set the distance.
-- **Everyday greeting: nod and smile.** A small nod of the head, sometimes with a slight bow, plus a smile, covers almost all casual situations — a shop assistant, a guide, a neighbor, someone you were introduced to.
+- **Everyday greeting: nod and smile.** A small nod of the head, sometimes with a slight bow, plus a smile, covers almost all casual situations; a shop assistant, a guide, a neighbor, someone you were introduced to.
 - **Business: handshake, following their lead.** A light handshake is common in professional settings. Wait for the other person to extend their hand first, keep it brief, and avoid a crushing grip. If they nod instead, nod back.
 - **First time meeting someone from online chat.** Months of messages still make the first real meeting a first introduction. Skip the hug; a handshake or a nod is the respectful choice. You can relax once they clearly signal familiarity.
 - **Goodbyes with casual friends.** A wave, a nod and a warm "再见" (goodbye) are perfectly natural. A hug is unnecessary and may make the other person stiffen up.
 - **When a hug is fine.** Close family and genuinely close friends do hug, and if a Chinese friend initiates one, feel free to return it. The point is about public and casual settings, not about never hugging anyone.
-- **Read the room.** Watch what the other person does with their body — do they step back, keep their hands to themselves, bow slightly? Mirror that. If in doubt, the more reserved option is almost always the right one.
+- **Read the room.** Watch what the other person does with their body; do they step back, keep their hands to themselves, bow slightly? Mirror that. If in doubt, the more reserved option is almost always the right one.
 - **Photos are fine.** Standing close for a group photo at a tourist site is normal and is not the same as a greeting hug. The discomfort is about unexpected personal contact, not about standing near someone.
 
 ## Good to know
 
-> This is not about China being unfriendly — it is a different way of showing respect. Keep your hands to yourself, smile and nod, and follow the other person's lead. You will come across as polite and self-aware rather than distant.
+> This is not about China being unfriendly; it is a different way of showing respect. Keep your hands to yourself, smile and nod, and follow the other person's lead. You will come across as polite and self-aware rather than distant.

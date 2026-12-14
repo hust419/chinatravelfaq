@@ -2,6 +2,7 @@
 title: "How to Use China's Metro and Buses"
 date: 2026-12-09
 draft: false
+lastVerified: 2026-12-14
 description: "A practical guide to public transport in Chinese cities: payment codes, security checks, English signage, and how to read the metro map."
 slug: "how-to-use-china-metro-and-bus"
 categories: ["Getting Around"]
@@ -24,10 +25,10 @@ Activate a **transit QR code** in Alipay or WeChat before you travel, scan it at
 
 ## Details
 
-- **Setting up a transit code.** In Alipay, open the **Transport** tab, switch the city at the top to where you actually are, then activate the metro/bus code and link a payment method. There is **no activation fee** — you only pay per ride. Repeat for each city, or use the national code where supported. Set it up in advance at your hotel; do not try to register at the gate in rush hour. A common mistake is showing the shop payment code at the gate — you need the code from the Transport section.
-- **Security checks.** Expect airport-style bag screening at metro entrances in most cities — even a small backpack goes through the scanner. Build in a few extra minutes.
+- **Setting up a transit code.** In Alipay, open the **Transport** tab, switch the city at the top to where you actually are, then activate the metro/bus code and link a payment method. There is **no activation fee**: you only pay per ride. Repeat for each city, or use the national code where supported. Set it up in advance at your hotel; do not try to register at the gate in rush hour. A common mistake is showing the shop payment code at the gate; you need the code from the Transport section.
+- **Security checks.** Expect airport-style bag screening at metro entrances in most cities; even a small backpack goes through the scanner. Build in a few extra minutes.
 - **Reading the system.** Lines are identified by number and color, and platforms clearly show direction and the next station. Apps like Amap (高德地图) or Baidu Maps give step-by-step routes in English with real-time updates.
 
 ## Good to know
 
-> Rush hour (roughly 7–9am and 5–7pm) is very crowded in big cities. If you are carrying luggage, avoid those windows. Watch the door closing beeps — gates and trains move quickly.
+> Rush hour (roughly 7–9am and 5–7pm) is very crowded in big cities. If you are carrying luggage, avoid those windows. Watch the door closing beeps, gates and trains move quickly.

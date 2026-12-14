@@ -177,3 +177,19 @@ a:hover { text-decoration: underline; }
 /* Related guides at the end of an article */
 .related { margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--line); }
 .related h2 { font-size: 1.25rem; margin: 0 0 16px; letter-spacing: -.01em; }
+
+/* Field-Checked review badge */
+.review-badge { display: flex; gap: 14px; align-items: flex-start; margin: 22px 0 0; padding: 14px 18px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); }
+.review-seal { flex: 0 0 auto; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--red); color: #fff; font-size: .95rem; font-weight: 700; margin-top: 2px; }
+.review-title { margin: 0 0 3px; font-size: .86rem; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; }
+.review-dot { color: var(--muted); font-weight: 400; }
+.review-sub { margin: 0; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+.review-sub a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Footer */
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1.3fr; gap: 28px; margin-bottom: 22px; text-align: left; }
+.footer-brand .footer-name { font-weight: 700; color: var(--text); font-size: 1rem; margin-bottom: 6px; }
+.footer-head { font-weight: 700; color: var(--text); font-size: .86rem; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 6px; }
+.footer-col p { margin: 4px 0; }
+.footer-fine { border-top: 1px solid var(--line); padding-top: 16px; }
+@media (max-width: 720px) { .footer-grid { grid-template-columns: 1fr; gap: 18px; } }
