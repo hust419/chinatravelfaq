@@ -22,8 +22,12 @@ ENDPOINTS = [
 ]
 
 
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; IndexNowSubmitter/1.0)"}
+
+
 def get_urls():
-    with urllib.request.urlopen(SITEMAP, timeout=30) as r:
+    req = urllib.request.Request(SITEMAP, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=30) as r:
         xml = r.read().decode("utf-8", "ignore")
     urls = re.findall(r"<loc>([^<]+)</loc>", xml)
     # Only submit URLs on our own domain, drop tag/thin pages if desired
@@ -49,7 +53,10 @@ def main():
         req = urllib.request.Request(
             ep,
             data=payload,
-            headers={"Content-Type": "application/json; charset=utf-8"},
+            headers={
+                "Content-Type": "application/json; charset=utf-8",
+                "User-Agent": "Mozilla/5.0 (compatible; IndexNowSubmitter/1.0)",
+            },
             method="POST",
         )
         try:
