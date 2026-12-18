@@ -2,7 +2,7 @@
 title: "Is China Safe for Tourists?"
 date: 2026-12-09
 draft: false
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 description: "China is one of the safest countries for travelers, but a few common scams and practical precautions are worth knowing before you go."
 slug: "is-china-safe-for-tourists"
 categories: ["Safety and Practical"]

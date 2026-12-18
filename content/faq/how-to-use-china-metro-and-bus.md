@@ -2,7 +2,7 @@
 title: "How to Use China's Metro and Buses"
 date: 2026-12-09
 draft: false
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 description: "A practical guide to public transport in Chinese cities: payment codes, security checks, English signage, and how to read the metro map."
 slug: "how-to-use-china-metro-and-bus"
 categories: ["Getting Around"]

@@ -2,7 +2,7 @@
 title: "12 China Travel Mistakes I Wish I'd Known Before Going"
 date: 2026-12-11
 draft: false
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 description: "Real-world lessons from a 25-day trip across China: booking mistakes, app quirks, payment traps and crowding surprises that no official guide tells you about."
 slug: "china-travel-mistakes-to-avoid"
 categories: ["Before You Go"]
@@ -20,6 +20,8 @@ faqs:
 ## The short answer
 
 Almost every painful moment on a first China trip traces back to **something not set up before departure**; payments, data, reservations, or a phone that cannot connect. Do those four things at home and the trip gets dramatically easier.
+
+If you would rather have one list to work through in order, see the [pre-departure checklist](/china-trip-checklist-before-you-fly/).
 
 ## Details
 

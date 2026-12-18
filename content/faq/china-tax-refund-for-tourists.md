@@ -8,7 +8,7 @@ slug: "china-tax-refund-for-tourists"
 categories: ["Money and Payment"]
 tags: ["tax refund", "shopping", "airport", "money"]
 lede: "Spend RMB 200 or more in a participating store and you can claim back the VAT when you leave China — up to 11%, and at some shops you get the cash on the spot."
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 faqs:
   - q: "How much do I need to spend to get a tax refund?"
     a: "RMB 200 in a single store on a single day, per person. The threshold was lowered from RMB 500 in April 2025, so even a modest souvenir purchase now qualifies. The goods must be unused and taken out of China by you within 90 days."

@@ -8,7 +8,7 @@ slug: "do-i-need-a-visa-for-china"
 categories: ["Before You Go"]
 tags: ["visa", "entry", "transit"]
 lede: "Whether you need a visa comes down to your passport and how long you plan to stay. A growing list of countries now enters visa-free, and the 240-hour transit rules cover most of the rest."
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 faqs:
   - q: "Do I need a visa to visit China?"
     a: "It depends on your passport. Nationals of 50 countries, including the UK, Canada, Australia, New Zealand, Japan, South Korea, most of the EU, Brazil and Argentina, can enter visa-free for up to 30 days of tourism, business or family visits. US passport holders still need a visa, or can use the 240-hour transit scheme if they are passing through."

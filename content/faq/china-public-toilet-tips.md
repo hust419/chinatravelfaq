@@ -2,7 +2,7 @@
 title: "Public Toilets in China: Bring Tissues and Read the Door"
 date: 2026-12-14
 draft: false
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 description: "Public restrooms in China often have no toilet paper, no clear male/female sign, and squat toilets. How to avoid the classic first-timer mistakes."
 slug: "china-public-toilet-tips"
 categories: ["Before You Go"]

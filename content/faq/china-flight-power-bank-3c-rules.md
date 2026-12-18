@@ -2,7 +2,7 @@
 title: "China Flight Power Bank Rules: The 3C (CCC) Mark You Must Check"
 date: 2026-12-14
 draft: false
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 description: "Since 28 June 2025, China bans power banks without a clear CCC (3C) mark on domestic flights. What is allowed, what gets confiscated, and how to check before you fly."
 slug: "china-flight-power-bank-3c-rules"
 categories: ["Before You Go"]

@@ -2,7 +2,7 @@
 title: "How to Visit the Forbidden City: Tickets, Routes and Rules"
 date: 2026-12-14
 draft: false
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 description: "A complete official-source guide for foreign visitors to the Palace Museum (Forbidden City) in Beijing: 7-day booking at 20:00, passport entry, peak/off-season prices and hours, one-way entrance gates, and recommended routes."
 slug: "forbidden-city-visit-guide"
 categories: ["Before You Go"]

@@ -2,7 +2,7 @@
 title: "Don't Hug: Greeting Etiquette for First-Timers in China"
 date: 2026-12-14
 draft: false
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 description: "The casual side-hug that feels natural in the US reads as awkward in China. What to do instead when meeting, greeting and saying goodbye."
 slug: "china-greeting-etiquette"
 categories: ["Before You Go"]

@@ -2,7 +2,7 @@
 title: "How to Visit Tiananmen Gate: Reservation Guide"
 date: 2026-12-11
 draft: false
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 description: "A step-by-step guide for foreign visitors to Tiananmen Gate in Beijing: where to book, when tickets are released, opening hours, prices, and how the gate, the square and the Forbidden City bookings differ."
 slug: "tiananmen-gate-reservation"
 categories: ["Before You Go"]

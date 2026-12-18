@@ -2,7 +2,7 @@
 title: "How to Ride China's High-Speed Rail"
 date: 2026-12-14
 draft: false
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 description: "Book China's high-speed trains on 12306 or Trip.com, what to do if you cannot verify your email or phone number, and how to board with a passport at the station."
 slug: "how-to-ride-china-high-speed-rail"
 categories: ["Getting Around"]

@@ -2,7 +2,7 @@
 title: "Tiananmen Square, Gate and Forbidden City in One Day: The Exact Route"
 date: 2026-12-14
 draft: false
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 description: "How to visit Tiananmen Square, climb Tiananmen Gate and tour the Forbidden City in a single day: the three separate bookings, the release times, the one-way walking order and how to handle the security checks."
 slug: "tiananmen-forbidden-city-one-day-route"
 categories: ["Before You Go"]

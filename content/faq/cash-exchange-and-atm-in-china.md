@@ -2,7 +2,7 @@
 title: "Cash, Exchange and ATMs in China"
 date: 2026-12-09
 draft: false
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 description: "How to get RMB in China: which ATMs work with foreign cards, where to exchange currency, how much cash to carry, and why Unlicensed exchange is risky."
 slug: "cash-exchange-and-atm-in-china"
 categories: ["Money and Payment"]
