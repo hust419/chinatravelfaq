@@ -50,6 +50,8 @@ Prices and hours change seasonally — check the official pages close to your tr
 
 The single biggest mistake visitors make is going on a **Saturday or Sunday**. Long cable-car queues, crowded watchtowers and no clean photos turn a highlight into a slog. A Beijing local who has helped dozens of lost tourists puts it bluntly: never go on a weekend, and get there when the gates open. **Tuesday to Thursday, 7:30am in peak season** is the sweet spot.
 
+How big is the difference? One couple who left their hotel at **6:45am** reached Mutianyu just after 8:00, walked straight onto the cable car, hiked from **tower 14 to tower 21 and back**, and finished around **11:00** — by which time the cable-car and toboggan queues were huge and the wall was packed. Going early is worth more than any other single decision you make about this trip.
+
 Avoid Chinese public holidays too — especially the **Mid-Autumn and National Day Golden Week** period. Our [Golden Week guide](/china-golden-week-holiday-crowds/) explains how to plan around the crowds.
 
 ## Getting to Mutianyu

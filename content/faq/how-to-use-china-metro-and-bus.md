@@ -16,7 +16,9 @@ faqs:
   - q: "How much does a metro ride cost?"
     a: "Typically 3–8 RMB depending on distance, making it one of the cheapest systems in the world. Buses are usually a flat 1–2 RMB."
   - q: "Do I need to queue for a paper ticket at the station?"
-    a: "No. Unlock a free city transit code in Alipay's Transport tab and scan it at the gate — many foreigners waste time lining up at ticket machines. Activate the code at your hotel, not at the gate during rush hour."
+    a: "No. Unlock a free city transit code in Alipay's Transport tab and scan it at the gate — many foreigners waste time lining up at ticket machines. Activate the code at your hotel, not at the gate during rush hour. In Beijing you can also tap a contactless foreign bank card directly at the gate."
+  - q: "What if the metro QR code does not work for me?"
+    a: "Step aside rather than blocking the gate. Use the English-mode ticket vending machine (cash, WeChat/Alipay QR or card), ask at the staffed counter, or buy a rechargeable Beijing Pass / Yikatong card with your passport at an airport or station counter.Beijing metro now supports contactless foreign cards at the gates, so a phone QR is no longer the only option."
 ---
 
 ## The short answer
@@ -26,6 +28,7 @@ Activate a **transit QR code** in Alipay or WeChat before you travel, scan it at
 ## Details
 
 - **Setting up a transit code.** In Alipay, open the **Transport** tab, switch the city at the top to where you actually are, then activate the metro/bus code and link a payment method. There is **no activation fee**: you only pay per ride. Repeat for each city, or use the national code where supported. Set it up in advance at your hotel; do not try to register at the gate in rush hour. A common mistake is showing the shop payment code at the gate; you need the code from the Transport section.
+- **Tap a foreign card, and know the fallback.** As of 2025–2026, Beijing metro gates accept contactless overseas Visa, Mastercard, JCB, American Express and UnionPay cards across the whole network — tap the same card in and out, with contactless enabled. Older guides still say the Beijing Alipay transit code fails for foreign phone numbers; that was a real problem on some earlier trips, but passport verification and contactless tap have largely fixed it. If a code or card still fails at the gate, step aside and use the **English-mode ticket vending machine** (cash / QR / card), the **staffed counter**, or buy a **Beijing Pass / Yikatong (一卡通)** smart card at an airport terminal or station counter with your passport and cash.
 - **Security checks.** Expect airport-style bag screening at metro entrances in most cities; even a small backpack goes through the scanner. Build in a few extra minutes.
 - **Reading the system.** Lines are identified by number and color, and platforms clearly show direction and the next station. Apps like Amap (高德地图) or Baidu Maps give step-by-step routes in English with real-time updates.
 

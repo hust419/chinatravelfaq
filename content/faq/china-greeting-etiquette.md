@@ -31,6 +31,7 @@ In the US, a light side-hug is normal between female and male friends, when meet
 - **When a hug is fine.** Close family and genuinely close friends do hug, and if a Chinese friend initiates one, feel free to return it. The point is about public and casual settings, not about never hugging anyone.
 - **Read the room.** Watch what the other person does with their body; do they step back, keep their hands to themselves, bow slightly? Mirror that. If in doubt, the more reserved option is almost always the right one.
 - **Photos are fine.** Standing close for a group photo at a tourist site is normal and is not the same as a greeting hug. The discomfort is about unexpected personal contact, not about standing near someone.
+- **Keep your voice down in public.** Many visitors comment on how quiet and reserved people are in public spaces in China, especially on the metro, in restaurants and in residential hutong lanes. Speaking loudly in a group can draw stares; matching the local volume reads as considerate.
 
 ## Good to know
 
