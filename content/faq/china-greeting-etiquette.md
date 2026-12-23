@@ -35,3 +35,5 @@ In the US, a light side-hug is normal between female and male friends, when meet
 ## Good to know
 
 > This is not about China being unfriendly; it is a different way of showing respect. Keep your hands to yourself, smile and nod, and follow the other person's lead. You will come across as polite and self-aware rather than distant.
+>
+> Greeting etiquette is just one of several small cultural adjustments that trip visitors up; see [China travel mistakes to avoid](/china-travel-mistakes-to-avoid/) for the practical ones.

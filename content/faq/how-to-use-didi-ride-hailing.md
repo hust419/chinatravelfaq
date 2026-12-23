@@ -36,3 +36,5 @@ Install **DiDi**, switch to English, link a card, and enter your destination in 
 > Drivers often call to confirm the pickup point. You can answer with a few words or let the call ring out; the driver sees your pin in the app. Save your hotel's phone number in Chinese in case you need the front desk to explain where you are.
 >
 > **A common complaint:** the in-app GPS can be badly off; some travelers report the pin landing far from their actual location. Before confirming, drag the pickup pin to your exact position, and always check the driver's license plate. If the pin stays wrong, hailing a street taxi is often faster; note that canceling after a driver accepts can carry a fee.
+>
+> You do not need a Chinese phone number to use DiDi; see [do you need a Chinese phone number](/do-you-need-a-chinese-phone-number/) for what a +86 number actually unlocks.

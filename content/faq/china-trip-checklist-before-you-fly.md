@@ -64,3 +64,5 @@ Run through this list at home, in the week before you fly. The items that matter
 ## Good to know
 
 > Bring a spare phone if you have one, with the same apps installed and signed in. If your main phone is lost or broken, replacing it and re-verifying payment apps in China is difficult. Also check that you can receive two-factor codes for your email and banking without your home SIM, because losing access to email can lock you out of the apps you set up.
+>
+> Want the short version of what most first-timers get wrong? See [China travel mistakes to avoid](/china-travel-mistakes-to-avoid/).

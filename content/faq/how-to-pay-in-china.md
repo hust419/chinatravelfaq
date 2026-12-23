@@ -30,9 +30,11 @@ Set up **Alipay** with your international card before you arrive, keep a little 
 - **Link a card before you go.** Download Alipay, register with your phone number, and add a Visa or Mastercard under "Bank Cards." You can complete the setup and verification at home, but payments with a foreign card only work inside mainland China. The first real test is your first purchase after you land, so make it a small one, such as a drink at a convenience store.
 - **Add a backup card.** Link a second card to each app. Banks treat charges from China very differently, and one declined card can leave you unable to pay. If a payment is declined and the app asks for more verification, open the in-app support and ask for a person; some travelers had to send a photo of themselves holding their passport before payments went through.
 - **How QR payments work.** Most transactions are "scan to pay": you scan the merchant's code, enter the amount, and confirm. A foreign-card transaction usually incurs a small service fee (around 3%) above a certain amount; check the app for current thresholds.
-- **Where cash still wins.** Small vendors, rural areas, some taxis, and certain ticket machines may only take cash or local apps. Withdraw RMB from major bank ATMs (Bank of China, ICBC) using a UnionPay-enabled card.
+- **Where cash still wins.** Small vendors, rural areas, some taxis, and certain ticket machines may only take cash or local apps. Withdraw RMB from major bank ATMs (Bank of China, ICBC) using a UnionPay-enabled card. See [cash, ATMs and exchanging money](/cash-exchange-and-atm-in-china/) for the details.
 - **Shared power banks.** Rent one through the Alipay mini-app (the interface is mostly Chinese). When you return it, scan the code again to close the rental, and check your bill; some travelers only got their deposit back after actively requesting it in the app.
 
 ## Good to know
 
 > Keep your passport handy: some payment apps ask for identity verification tied to your passport number. Also, a working mobile data connection is essential; payment is almost impossible offline.
+>
+> Shopping for souvenirs? Foreign visitors can claim a VAT refund on eligible purchases — see [China's tax refund for tourists](/china-tax-refund-for-tourists/).

@@ -19,7 +19,7 @@ faqs:
 
 ## The short answer
 
-You will use far less cash than you expect. A few hundred yuan covers the stalls, small temples and occasional taxi that will not scan a QR code, and everything else goes through Alipay or WeChat Pay. Withdraw from a major bank ATM, exchange only at official counters, and skip the street money-changers entirely.
+You will use far less cash than you expect. A few hundred yuan covers the stalls, small temples and occasional taxi that will not scan a QR code, and everything else goes through Alipay or WeChat Pay — see [how to pay in China](/how-to-pay-in-china/) for the app setup. Withdraw from a major bank ATM, exchange only at official counters, and skip the street money-changers entirely.
 
 ## Details
 

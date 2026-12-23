@@ -57,3 +57,5 @@ You can do **Tiananmen Square → Tiananmen Gate → Forbidden City** in one day
 > The single most common mistake is treating these as one ticket. They are not. But the same-day reservation link means one booking (the Forbidden City or the gate) quietly covers your square entry; use it. Book early, bring the passport you registered with, and go early in the morning.
 >
 > Release times, the reservation-link rule and opening hours can change. Confirm all three on the official sites linked below before you travel.
+>
+> Looking for dinner afterwards? [Niujie, Beijing's halal food street](/niujie-beijing-halal-food-street/), is a good change from the overpriced snack streets near the tourist core.

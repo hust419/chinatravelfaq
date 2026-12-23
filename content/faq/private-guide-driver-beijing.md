@@ -43,7 +43,7 @@ That question has two answers, and the second one travels further than Beijing.
 
 **Second, the search.** You are not limited to one city. Large booking platforms such as **Trip.com** list private tours, guides and car charters for **almost any destination** — Beijing, Shanghai, Xi'an, Paris and many more. You search by city, compare the options in one place, and book the combination that suits you.
 
-> New to China logistics? See [How to Ride China's High-Speed Rail](/how-to-ride-china-high-speed-rail/) and [Apps to Install Before Your China Trip](/apps-to-install-before-china-trip/).
+> New to China logistics? See [How to Ride China's High-Speed Rail](/how-to-ride-china-high-speed-rail/) and [Apps to Install Before Your China Trip](/apps-to-install-before-china-trip/). If your trip is to the Great Wall, start with [Mutianyu vs Badaling](/mutianyu-vs-badaling-great-wall/) before you book a car.
 
 ## Guide vs driver: are they the same person?
 

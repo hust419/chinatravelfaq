@@ -55,7 +55,7 @@ This is why Google Maps can look plausible and still send you to the wrong metro
 ## Set it up before you fly
 
 1. **Download before departure.** Google Play is unavailable in China and the China App Store is a different catalogue. Install and open both apps at home while your app store and network work normally. See our [apps to install before your China trip](/apps-to-install-before-china-trip/).
-2. **Sign in (optional but useful).** Basic navigation needs no account. To save favourites or book rides, AMAP Global takes international numbers from 65 countries and regions; the mainland app also accepts Alipay, WeChat or Apple ID login.
+2. **Sign in (optional but useful).** Basic navigation needs no account. To save favourites or book rides, AMAP Global takes international numbers from 65 countries and regions; the mainland app also accepts Alipay, WeChat or Apple ID login. For a full breakdown of what a +86 number does and does not unlock, see [do you need a Chinese phone number](/do-you-need-a-chinese-phone-number/).
 3. **Save your hotel in Chinese.** Copy the Chinese name and address from your booking confirmation and save it as a favourite. This is the single habit that prevents most "where is my hotel?" moments.
 4. **Download offline maps** over hotel Wi-Fi. Amap's offline data loads the base map and basic driving routes, but live search, traffic, transit and ride-hailing still need a data connection — so keep your [eSIM or mobile data](/best-esim-and-internet-in-china/) active.
 

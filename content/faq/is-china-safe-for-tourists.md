@@ -30,3 +30,5 @@ Yes, and by a wide margin. Violent crime against visitors is rare, streets are b
 ## Good to know
 
 > Save emergency numbers (110 police, 120 ambulance, 119 fire) in your phone before you go. If you need help, approach uniformed police or staff at a hotel; most large hotels have English-speaking reception.
+>
+> To avoid the bargain-basement tour scams above altogether, see [how to book a legitimate private tour or driver](/private-guide-driver/).

@@ -30,3 +30,5 @@ Do your app setup at home, not on arrival. Alipay and WeChat for paying, DiDi fo
 ## Good to know
 
 > Keep your phone charged; almost every part of travel in China, from paying to hailing a ride, runs through a phone. Carry a power bank with a CCC mark, and install your eSIM before you leave home, not after you land. Download a second translation app as well; some travelers end up preferring a different one from the app they planned to use.
+>
+> For the map apps in this list, see [Google Maps in China? Use Amap and Apple Maps](/google-maps-in-china-amap-guide/).

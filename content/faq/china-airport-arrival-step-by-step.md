@@ -36,3 +36,5 @@ Keep your **passport**, **arrival card QR code**, **hotel address** and **onward
 ## Good to know
 
 > Save your hotel's name and address in Chinese on your phone; it makes showing taxi drivers and completing arrival forms much easier. Official taxi queues have staff in uniforms; ignore anyone offering a "special price."
+>
+> Need to get online at the airport? See [do you need a Chinese phone number](/do-you-need-a-chinese-phone-number/) for Wi-Fi login options that work without a +86 SMS code.

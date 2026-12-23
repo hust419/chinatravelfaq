@@ -39,3 +39,5 @@ If you would rather have one list to work through in order, see the [pre-departu
 > The point is not that China is difficult; it is that a handful of five-minute setup tasks done at home prevent most of the misery. Payments, data, transit code, reservations, and exact name matching on train tickets cover the big ones.
 >
 > Policies, apps and ticket windows change often. Verify time-sensitive details against official sources close to your travel date rather than relying on any single guide.
+>
+> Social customs differ too: a friendly hug is not the norm in casual or business settings in China. See [Chinese greeting etiquette](/china-greeting-etiquette/) for what to do instead.

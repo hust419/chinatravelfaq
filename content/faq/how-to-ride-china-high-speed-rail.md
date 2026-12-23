@@ -59,3 +59,5 @@ If your first 12306 booking goes through, there is no reason to switch for the r
 ## Good to know
 
 > Stations are large and the security line can be long. If you miss your train, go to the ticket counter: you can usually change to a later train, subject to availability and a possible fee.
+>
+> Tickets sell out fastest around public holidays; see [China's Golden Week and holiday crowds](/china-golden-week-holiday-crowds/) for release windows and waitlist tactics.
