@@ -1,8 +1,8 @@
 ---
 title: "Niujie: Beijing's Halal Food Street (Better Than Tourist Snack Streets)"
-date: 2026-12-21
+date: 2026-12-23
 draft: false
-lastVerified: 2026-12-18
+lastVerified: 2026-12-23
 description: "Skip the overpriced tourist snack streets and eat where Beijingers actually go. A practical guide to Niujie, Beijing's thousand-year-old Hui Muslim food street: what to eat, how to get there, prices and etiquette."
 slug: "niujie-beijing-halal-food-street"
 categories: ["Safety and Practical"]

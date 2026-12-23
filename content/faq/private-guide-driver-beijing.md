@@ -2,7 +2,7 @@
 title: "How to Book a Private Tour Anywhere: Guides, Drivers and Costs on Trip.com"
 date: 2026-12-21
 draft: false
-lastVerified: 2026-12-18
+lastVerified: 2026-12-21
 description: "Need a private guide and driver — in Beijing, Shanghai, Xi'an, Paris or almost anywhere else? In mainland China the guide and driver are usually two different people. Here is what each role costs, how to search Trip.com for any destination, and how to avoid a shopping-stop trap."
 slug: "private-guide-driver"
 aliases: ["/private-guide-driver-beijing/"]

@@ -1,8 +1,8 @@
 ---
 title: "China Golden Week and Holiday Crowds: When Not to Travel and How to Book Around It"
-date: 2026-12-21
+date: 2026-12-23
 draft: false
-lastVerified: 2026-12-18
+lastVerified: 2026-12-23
 description: "What China's Golden Week and other public holidays mean for foreign travelers: which dates to avoid, how far ahead trains and attractions sell out, and how to plan around the crowds."
 slug: "china-golden-week-holiday-crowds"
 categories: ["Before You Go"]

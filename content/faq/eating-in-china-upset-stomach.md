@@ -2,7 +2,7 @@
 title: "Eating in China Without an Upset Stomach: What Travellers Actually Recommend"
 date: 2026-12-21
 draft: false
-lastVerified: 2026-12-18
+lastVerified: 2026-12-21
 description: "Why Chinese food upsets some foreign stomachs, and what actually helps: less oil and spice, mild steamed dishes, established restaurants, probiotics, and a few days to adapt. Practical advice drawn from travellers and health sources."
 slug: "eating-in-china-upset-stomach"
 categories: ["Safety and Practical"]

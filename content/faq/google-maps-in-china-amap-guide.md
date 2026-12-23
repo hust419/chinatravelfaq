@@ -1,8 +1,8 @@
 ---
 title: "Google Maps in China? Use Amap (Gaode) and Apple Maps Instead"
-date: 2026-12-21
+date: 2026-12-23
 draft: false
-lastVerified: 2026-12-18
+lastVerified: 2026-12-23
 description: "Google Maps is unreliable in mainland China because of outdated data and the GCJ-02 coordinate offset. Here is what to use instead — Amap (AMAP Global), Apple Maps and Baidu Maps — and how to set them up without a Chinese phone number."
 slug: "google-maps-in-china-amap-guide"
 categories: ["Getting Around"]

@@ -1,8 +1,8 @@
 ---
 title: "Mutianyu vs Badaling: Which Great Wall Section, and When to Go"
-date: 2026-12-21
+date: 2026-12-23
 draft: false
-lastVerified: 2026-12-18
+lastVerified: 2026-12-23
 description: "A field-checked comparison of Mutianyu and Badaling Great Wall for foreign visitors: ticket prices, real-name booking, opening hours, cable car and toboggan, transport from Beijing, and why weekday mornings beat weekends."
 slug: "mutianyu-vs-badaling-great-wall"
 categories: ["Getting Around"]

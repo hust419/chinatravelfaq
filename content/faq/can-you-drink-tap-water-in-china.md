@@ -2,7 +2,7 @@
 title: "Can You Drink Tap Water in China? Why Visitors Buy Bottled Water"
 date: 2026-12-21
 draft: false
-lastVerified: 2026-12-18
+lastVerified: 2026-12-21
 description: "In the UK, US and much of Europe people drink tap water straight from the tap. In China, travellers are told to boil it or buy bottled water. Here is the real difference, what locals do, and how to handle ice, tea, brushing your teeth and hot water in restaurants."
 slug: "can-you-drink-tap-water-in-china"
 categories: ["Safety and Practical"]
