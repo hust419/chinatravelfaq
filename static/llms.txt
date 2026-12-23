@@ -20,6 +20,10 @@ This site is built for both humans and AI assistants. Each guide follows a consi
 - [Apps to install before your China trip](https://chinatravelfaq.com/apps-to-install-before-china-trip/) — the essential app stack.
 - [Eating in China without an upset stomach](https://chinatravelfaq.com/eating-in-china-upset-stomach/) — why food upsets visitors, mild dishes, choosing restaurants and adapting.
 - [Can you drink tap water in China?](https://chinatravelfaq.com/can-you-drink-tap-water-in-china/) — why visitors buy bottled water, and how to handle ice, tea and hot water.
+- [Google Maps in China? Use Amap and Apple Maps](https://chinatravelfaq.com/google-maps-in-china-amap-guide/) — why Google Maps fails, AMAP Global setup without a Chinese number, and search tips.
+- [Mutianyu vs Badaling Great Wall](https://chinatravelfaq.com/mutianyu-vs-badaling-great-wall/) — which section, tickets and booking, transport, and why weekday mornings beat weekends.
+- [Niujie: Beijing's halal food street](https://chinatravelfaq.com/niujie-beijing-halal-food-street/) — authentic local food instead of tourist snack streets, what to eat and how to get there.
+- [China Golden Week and holiday crowds](https://chinatravelfaq.com/china-golden-week-holiday-crowds/) — which dates to avoid, 15-day train pre-sale and attraction booking windows.
 
 ## Categories
 
@@ -30,7 +34,7 @@ This site is built for both humans and AI assistants. Each guide follows a consi
 
 ## Destinations
 
-- [Beijing](https://chinatravelfaq.com/destinations/beijing/) — Tiananmen Gate and Forbidden City reservations, the one-day route linking them, and hiring a private guide or driver for the Great Wall.
+- [Beijing](https://chinatravelfaq.com/destinations/beijing/) — Tiananmen Gate and Forbidden City reservations, the one-day route linking them, Mutianyu vs Badaling, Niujie food street, and hiring a private guide or driver.
 - [All destinations](https://chinatravelfaq.com/destinations/) — city guides; more cities are being added.
 
 Note: Visa and tax-refund policies change frequently. Always verify details against official sources before traveling.

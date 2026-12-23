@@ -15,6 +15,8 @@ faqs:
     a: "Carry a small amount of RMB as a backup — roughly 200–500 yuan. It is useful for taxis that will not take app payments, small stalls, and emergencies, though most daily spending is done by phone."
   - q: "Is Alipay or WeChat Pay better for tourists?"
     a: "Alipay is generally easier for foreigners: its international card support is more mature and the English interface is clearer. Many travelers set up both, since some merchants only display one type of QR code."
+  - q: "Is there a special 'Alipay Tourist Pass' I need to sign up for?"
+    a: "No. There is no separate product called the 'Alipay Tourist Pass' — some viral posts use that name loosely. You simply download the regular Alipay app, register with your phone number, link an international Visa or Mastercard, and complete passport verification. That works for payment QR codes and transit codes. Coverage is broad but not universal: some small shops and stalls still cannot process foreign cards, so carry a little cash."
   - q: "What about shared power banks?"
     a: "You can rent one through Alipay's mini-app, but the interface is mostly in Chinese. After returning it, re-scan the code to end the rental, and check your bill — some travelers had to actively request their deposit back in the app."
 ---

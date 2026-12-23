@@ -12,7 +12,7 @@ faqs:
   - q: "Is China safe for solo and female travelers?"
     a: "Generally yes. Violent crime against tourists is rare, and public spaces are well monitored. Normal precautions apply, especially late at night and in unfamiliar areas."
   - q: "What common scams should tourists watch for?"
-    a: "Watch for overcharging at tourist sites, 'art student' or tea-house invitations that lead to inflated bills, unofficial taxis, and QR codes swapped by vendors. Confirm prices before you pay."
+    a: "Watch for overcharging at tourist sites, 'art student' or tea-house invitations that lead to inflated bills, unofficial taxis that refuse the meter, QR codes swapped by vendors, and bargain '¥100 all-inclusive' Great Wall day tours that force you through several souvenir shops. Confirm prices before you pay, use official taxis or DiDi, and book day tours through reputable operators."
   - q: "What emergency numbers should I know?"
     a: "Dial 110 for police, 120 for an ambulance, and 119 for fire. Your embassy or consulate can assist in serious emergencies."
 ---
