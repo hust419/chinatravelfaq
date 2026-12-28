@@ -28,6 +28,7 @@ This site is built for both humans and AI assistants. Each guide follows a consi
 - [Translation apps and Chinese phrases for China](https://chinatravelfaq.com/translation-apps-and-chinese-phrases/) — apps that work without a VPN, camera and offline setup, and eight essential phrases with pinyin.
 - [How to use DianPing to find restaurants](https://chinatravelfaq.com/how-to-use-dianping-in-china/) — China's restaurant review app without a Chinese phone number, scores, Must-Eat List and deals.
 - [Beijing hutongs: Shichahai, Yandai Byway and Nanluoguxiang](https://chinatravelfaq.com/beijing-hutongs-guide/) — lively evening lanes, what to expect and how to walk them.
+- [Where to stay in China: Beijing, Xi'an and Chongqing hotels on Trip.com](https://chinatravelfaq.com/china-hotel-booking-trip-com/) — budget vs view hotels, neighbourhood checks, and how to verify a hotel accepts foreign passports.
 
 ## Categories
 
@@ -38,7 +39,7 @@ This site is built for both humans and AI assistants. Each guide follows a consi
 
 ## Destinations
 
-- [Beijing](https://chinatravelfaq.com/destinations/beijing/) — Tiananmen Gate and Forbidden City reservations, the one-day route linking them, Mutianyu vs Badaling, Niujie food street, evening hutongs, and hiring a private guide or driver.
+- [Beijing](https://chinatravelfaq.com/destinations/beijing/) — Tiananmen Gate and Forbidden City reservations, the one-day route linking them, Mutianyu vs Badaling, Niujie food street, evening hutongs, hotels near Qianmen, and hiring a private guide or driver.
 - [All destinations](https://chinatravelfaq.com/destinations/) — city guides; more cities are being added.
 
 Note: Visa and tax-refund policies change frequently. Always verify details against official sources before traveling.
