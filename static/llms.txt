@@ -33,6 +33,7 @@ This site is built for both humans and AI assistants. Each guide follows a consi
 - [Day trips from Shanghai by high-speed rail](https://chinatravelfaq.com/shanghai-day-trips-by-high-speed-rail/) — fastest times to Suzhou, Hangzhou, Nanjing and more, station choices, passport booking and day trip vs overnight.
 - [Jiangnan water towns from Shanghai](https://chinatravelfaq.com/jiangnan-water-towns-from-shanghai/) — Zhujiajiao by Metro Line 17, Wuzhen, Tongli, Xitang and Zhouzhuang, ticket prices and why an overnight matters.
 - [Suzhou in 1–2 days](https://chinatravelfaq.com/suzhou-overnight-guide/) — garden and museum reservations with a passport, Pingjiang Road, Tiger Hill and live pingtan.
+- [Registering a QQ account outside China](https://chinatravelfaq.com/qq-register-outside-china/) — the official two-helper QR security check, helper eligibility conditions, and why WeChat is the practical fallback for travelers.
 
 ## Categories
 
