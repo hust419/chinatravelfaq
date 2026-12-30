@@ -34,6 +34,7 @@ This site is built for both humans and AI assistants. Each guide follows a consi
 - [Jiangnan water towns from Shanghai](https://chinatravelfaq.com/jiangnan-water-towns-from-shanghai/) — Zhujiajiao by Metro Line 17, Wuzhen, Tongli, Xitang and Zhouzhuang, ticket prices and why an overnight matters.
 - [Suzhou in 1–2 days](https://chinatravelfaq.com/suzhou-overnight-guide/) — garden and museum reservations with a passport, Pingjiang Road, Tiger Hill and live pingtan.
 - [Registering a QQ account outside China](https://chinatravelfaq.com/qq-register-outside-china/) — the official two-helper QR security check, helper eligibility conditions, and why WeChat is the practical fallback for travelers.
+- [A local-first Guangzhou guide](https://chinatravelfaq.com/guangzhou-local-experience-guide/) — yum cha in Liwan, Xiguan and Cantonese opera, Shunde food day trip, and a January flower-market timing check.
 
 ## Categories
 
@@ -46,6 +47,7 @@ This site is built for both humans and AI assistants. Each guide follows a consi
 
 - [Beijing](https://chinatravelfaq.com/destinations/beijing/) — Tiananmen Gate and Forbidden City reservations, the one-day route linking them, Mutianyu vs Badaling, Niujie food street, evening hutongs, hotels near Qianmen, and hiring a private guide or driver.
 - [Shanghai](https://chinatravelfaq.com/destinations/shanghai/) — five-day Shanghai itinerary, high-speed rail day trips to Suzhou, Hangzhou and Nanjing, Jiangnan water towns, and a Suzhou overnight with garden and museum reservations.
+- [Guangzhou](https://chinatravelfaq.com/destinations/guangzhou/) — Liwan yum cha, Xiguan and Lychee Bay opera, and a Shunde food day trip.
 - [All destinations](https://chinatravelfaq.com/destinations/) — city guides; more cities are being added.
 
 Note: Visa and tax-refund policies change frequently. Always verify details against official sources before traveling.
